@@ -1,2153 +1,1704 @@
-{
-  "publications": [
-    {
-      "id": "doi-10-5281-zenodo-17233542",
-      "title": "Dataset for \"Real-space observation of flat-band ultrastrong coupling between optical phonons and surface plasmon polaritons\"",
-      "year": 2025,
-      "type": "data-set",
-      "journal": "Zenodo",
-      "venue": "Zenodo",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Edoardo Vicentini"
+[
+  {
+    "openalex_id": "https://openalex.org/W4414313376",
+    "openalex_url": "https://openalex.org/W4414313376",
+    "title": "Microcombs for Hyperspectral Digital Holography",
+    "authors": [
+      "Stephan Amann",
+      "Edoardo Vicentini",
+      "Bingxin Xu",
+      "Chao Xiang",
+      "Yang He",
+      "Qiang Lin",
+      "John E. Bowers",
+      "Theodor W. H\u00e4nsch",
+      "Kerry J. Vahala",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2025,
+    "volume": "",
+    "issue": "",
+    "pages": "SS113_4-SS113_4",
+    "doi": "10.1364/cleo_si.2025.ss113_4",
+    "doi_url": "https://doi.org/10.1364/cleo_si.2025.ss113_4",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
       ],
-      "doi": "10.5281/zenodo.17233542",
-      "links": {
-        "doi": "https://doi.org/10.5281/zenodo.17233542"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 200123439,
-        "orcid_path": "/0000-0003-1850-2327/work/200123439"
-      }
-    },
-    {
-      "id": "doi-10-5281-zenodo-17233542-200123440",
-      "title": "Dataset for \"Real-space observation of flat-band ultrastrong coupling between optical phonons and surface plasmon polaritons\"",
-      "year": 2025,
-      "type": "data-set",
-      "journal": "Zenodo",
-      "venue": "Zenodo",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Edoardo Vicentini"
-      ],
-      "doi": "10.5281/zenodo.17233542",
-      "links": {
-        "doi": "https://doi.org/10.5281/zenodo.17233542"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 200123440,
-        "orcid_path": "/0000-0003-1850-2327/work/200123440"
-      }
-    },
-    {
-      "id": "doi-10-1038-s41563-025-02412-6",
-      "title": "Real-space observation of flat-band ultrastrong coupling between optical phonons and surface plasmon polaritons",
-      "year": 2025,
-      "type": "journal-article",
-      "journal": "Nature Materials",
-      "venue": "Nature Materials",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Edoardo Vicentini",
-        "Xabier Arrieta",
-        "Martin Schnell",
-        "Nicolas Pajusco",
-        "Felix Begemann",
-        "Maria Barra Burillo",
-        "Maria Ramos",
-        "Andrei Bylinkin",
-        "Ruben Esteban",
-        "Javier Aizpurua",
-        "Rainer Hillenbrand"
-      ],
-      "doi": "10.1038/s41563-025-02412-6",
-      "links": {
-        "doi": "https://doi.org/10.1038/s41563-025-02412-6",
-        "url": "https://doi.org/10.1038/s41563-025-02412-6"
-      },
-      "tags": [],
-      "selected": true,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 200125383,
-        "orcid_path": "/0000-0003-1850-2327/work/200125383"
-      }
-    },
-    {
-      "id": "doi-10-5281-zenodo-17599547",
-      "title": "Real-space observation of flat-band ultrastrong coupling between optical phonons and surface plasmon polaritons",
-      "year": 2025,
-      "type": "other",
-      "journal": "Zenodo",
-      "venue": "Zenodo",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Edoardo Vicentini",
-        "Xabier Arrieta",
-        "Martin Schnell",
-        "Nicolas Pajusco",
-        "Felix Begemann",
-        "Maria Barra Burillo",
-        "Maria Ramos",
-        "Andrei Bylinkin",
-        "Ruben Esteban",
-        "Javier Aizpurua",
-        "Rainer Hillenbrand"
-      ],
-      "doi": "10.5281/zenodo.17599547",
-      "links": {
-        "doi": "https://doi.org/10.5281/zenodo.17599547"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 200234477,
-        "orcid_path": "/0000-0003-1850-2327/work/200234477"
-      }
-    },
-    {
-      "id": "doi-10-5281-zenodo-17599547-200234478",
-      "title": "Real-space observation of flat-band ultrastrong coupling between optical phonons and surface plasmon polaritons",
-      "year": 2025,
-      "type": "other",
-      "journal": "Zenodo",
-      "venue": "Zenodo",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Edoardo Vicentini",
-        "Xabier Arrieta",
-        "Martin Schnell",
-        "Nicolas Pajusco",
-        "Felix Begemann",
-        "Maria Barra Burillo",
-        "Maria Ramos",
-        "Andrei Bylinkin",
-        "Ruben Esteban",
-        "Javier Aizpurua",
-        "Rainer Hillenbrand"
-      ],
-      "doi": "10.5281/zenodo.17599547",
-      "links": {
-        "doi": "https://doi.org/10.5281/zenodo.17599547"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 200234478,
-        "orcid_path": "/0000-0003-1850-2327/work/200234478"
-      }
-    },
-    {
-      "id": "doi-10-17863-cam-123241",
-      "title": "Real-space observation of ultraconfined in-plane anisotropic acoustic terahertz plasmon polaritons.",
-      "year": 2025,
-      "type": "journal-article",
-      "journal": "Springer Nature",
-      "venue": "Springer Nature",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "S Chen",
-        "PL Leng",
-        "A Kone\u010dn\u00e1",
-        "E Modin",
-        "M Gutierrez-Amigo",
-        "E Vicentini",
-        "B Mart\u00edn-Garc\u00eda",
-        "M Barra-Burillo",
-        "I Niehues",
-        "C Maciel Escudero",
-        "XY Xie",
-        "LE Hueso",
-        "E Artacho",
-        "J Aizpurua",
-        "I Errea",
-        "MG Vergniory",
-        "A Chuvilin",
-        "FX Xiu",
-        "R Hillenbrand"
-      ],
-      "doi": "10.17863/cam.123241",
-      "links": {
-        "doi": "https://doi.org/10.17863/cam.123241"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 197288450,
-        "orcid_path": "/0000-0003-1850-2327/work/197288450"
-      }
-    },
-    {
-      "id": "doi-10-1364-oe-491397",
-      "title": "High-resolution mid-infrared spectroscopy based on ultrafast Cr:ZnSe laser",
-      "year": 2023,
-      "type": "journal-article",
-      "journal": "Optics Express",
-      "venue": "Optics Express",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Edoardo Vicentini",
-        "Alessio Gambetta",
-        "Francesco Canella",
-        "Nicola Coluccelli",
-        "Paolo Laporta",
-        "Gianluca Galzerano"
-      ],
-      "doi": "10.1364/OE.491397",
-      "links": {
-        "doi": "https://doi.org/10.1364/OE.491397",
-        "url": "https://doi.org/10.1364/OE.491397"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 136776394,
-        "orcid_path": "/0000-0003-1850-2327/work/136776394"
-      }
-    },
-    {
-      "id": "doi-10-1364-oe-483804",
-      "title": "Identification of weak molecular absorption in single-wavelength s-SNOM images",
-      "year": 2023,
-      "type": "journal-article",
-      "journal": "Optics Express",
-      "venue": "Optics Express",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Iris Niehues",
-        "Lars Mester",
-        "Edoardo Vicentini",
-        "Daniel Wigger",
-        "Martin Schnell",
-        "Rainer Hillenbrand"
-      ],
-      "doi": "10.1364/OE.483804",
-      "links": {
-        "doi": "https://doi.org/10.1364/OE.483804",
-        "url": "https://doi.org/10.1364/OE.483804"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 128499828,
-        "orcid_path": "/0000-0003-1850-2327/work/128499828"
-      }
-    },
-    {
-      "id": "doi-10-1364-oe-483804journal",
-      "title": "Identification of weak molecular absorption in single-wavelength s-SNOM images",
-      "year": 2023,
-      "type": "journal-article",
-      "journal": "Optics Express",
-      "venue": "Optics Express",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Niehues, Iris",
-        "Mester, Lars",
-        "Vicentini, Edoardo",
-        "Wigger, Daniel",
-        "Schnell, Martin",
-        "Hillenbrand, Rainer"
-      ],
-      "doi": "10.1364/OE.483804JOURNAL",
-      "links": {
-        "doi": "https://doi.org/10.1364/OE.483804JOURNAL",
-        "url": "https://publons.com/wos-op/publon/57005464/"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 132953371,
-        "orcid_path": "/0000-0003-1850-2327/work/132953371"
-      }
-    },
-    {
-      "id": "doi-10-1364-oe-483804journal-132955171",
-      "title": "Identification of weak molecular absorption in single-wavelength s-SNOM images",
-      "year": 2023,
-      "type": "journal-article",
-      "journal": "Optics Express",
-      "venue": "Optics Express",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Niehues, Iris",
-        "Mester, Lars",
-        "Vicentini, Edoardo",
-        "Wigger, Daniel",
-        "Schnell, Martin",
-        "Hillenbrand, Rainer"
-      ],
-      "doi": "10.1364/OE.483804JOURNAL",
-      "links": {
-        "doi": "https://doi.org/10.1364/OE.483804",
-        "url": "https://publons.com/wos-op/publon/57005464/"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 132955171,
-        "orcid_path": "/0000-0003-1850-2327/work/132955171"
-      }
-    },
-    {
-      "id": "doi-10-1364-oe-492213",
-      "title": "Pseudoheterodyne interferometry for multicolor near-field imaging",
-      "year": 2023,
-      "type": "journal-article",
-      "journal": "Optics Express",
-      "venue": "Optics Express",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Edoardo Vicentini",
-        "Wiwat Nuansing",
-        "Iris Niehues",
-        "Iban Amenabar",
-        "Alexander M. Bittner",
-        "Rainer Hillenbrand",
-        "Martin Schnell"
-      ],
-      "doi": "10.1364/OE.492213",
-      "links": {
-        "doi": "https://doi.org/10.1364/OE.492213",
-        "url": "https://doi.org/10.1364/OE.492213"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 137252843,
-        "orcid_path": "/0000-0003-1850-2327/work/137252843"
-      }
-    },
-    {
-      "id": "doi-10-60692-asfj0-x7303",
-      "title": "Pseudoheterodyne interferometry for multicolor near-field imaging",
-      "year": 2023,
-      "type": "other",
-      "journal": "OpenAlex",
-      "venue": "OpenAlex",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        " Edoardo Vicentini",
-        " Wiwat Nuansing",
-        " Iris Niehues",
-        " Ib\u00e1n Amenabar",
-        " Alexander M. Bittner",
-        " Rainer Hillenbrand",
-        " Martin Schnell"
-      ],
-      "doi": "10.60692/asfj0-x7303",
-      "links": {
-        "doi": "https://doi.org/10.60692/asfj0-x7303"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 163644625,
-        "orcid_path": "/0000-0003-1850-2327/work/163644625"
-      }
-    },
-    {
-      "id": "doi-10-60692-at2bx-wxp93",
-      "title": "Pseudoheterodyne interferometry for multicolor near-field imaging",
-      "year": 2023,
-      "type": "other",
-      "journal": "OpenAlex",
-      "venue": "OpenAlex",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        " Edoardo Vicentini",
-        " Wiwat Nuansing",
-        " Iris Niehues",
-        " Ib\u00e1n Amenabar",
-        " Alexander M. Bittner",
-        " Rainer Hillenbrand",
-        " Martin Schnell"
-      ],
-      "doi": "10.60692/at2bx-wxp93",
-      "links": {
-        "doi": "https://doi.org/10.60692/at2bx-wxp93"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 163644626,
-        "orcid_path": "/0000-0003-1850-2327/work/163644626"
-      }
-    },
-    {
-      "id": "doi-10-60692-at2bx-wxp93-163644627",
-      "title": "Pseudoheterodyne interferometry for multicolor near-field imaging",
-      "year": 2023,
-      "type": "other",
-      "journal": "OpenAlex",
-      "venue": "OpenAlex",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        " Edoardo Vicentini",
-        " Wiwat Nuansing",
-        " Iris Niehues",
-        " Ib\u00e1n Amenabar",
-        " Alexander M. Bittner",
-        " Rainer Hillenbrand",
-        " Martin Schnell"
-      ],
-      "doi": "10.60692/at2bx-wxp93",
-      "links": {
-        "doi": "https://doi.org/10.60692/at2bx-wxp93"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 163644627,
-        "orcid_path": "/0000-0003-1850-2327/work/163644627"
-      }
-    },
-    {
-      "id": "doi-10-1038-s41563-023-01547-8",
-      "title": "Real-space observation of ultraconfined in-plane anisotropic acoustic terahertz plasmon polaritons",
-      "year": 2023,
-      "type": "journal-article",
-      "journal": "Nature Materials",
-      "venue": "Nature Materials",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "S. Chen",
-        "P. L. Leng",
-        "A. Kone\u010dn\u00e1",
-        "E. Modin",
-        "M. Gutierrez-Amigo",
-        "E. Vicentini",
-        "B. Mart\u00edn-Garc\u00eda",
-        "M. Barra-Burillo",
-        "I. Niehues",
-        "C. Maciel Escudero",
-        "X. Y. Xie",
-        "L. E. Hueso",
-        "E. Artacho",
-        "J. Aizpurua",
-        "I. Errea",
-        "M. G. Vergniory",
-        "A. Chuvilin",
-        "F. X. Xiu",
-        "R. Hillenbrand"
-      ],
-      "doi": "10.1038/s41563-023-01547-8",
-      "links": {
-        "doi": "https://doi.org/10.1038/s41563-023-01547-8",
-        "url": "https://doi.org/10.1038/s41563-023-01547-8"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 134350732,
-        "orcid_path": "/0000-0003-1850-2327/work/134350732"
-      }
-    },
-    {
-      "id": "doi-10-1109-jlt-2021-3138278",
-      "title": "Single-Frequency Dy:ZBLAN Fiber Laser Tunable in the Wavelength Range From 2.925 to 3.250 $\\mu$m",
-      "year": 2022,
-      "type": "journal-article",
-      "journal": "Journal of Lightwave Technology",
-      "venue": "Journal of Lightwave Technology",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Pinghua Tang",
-        "Yuchen Wang",
-        "Edoardo Vicentini",
-        "Francesco Canella",
-        "Lisa Marta Molteni",
-        "Nicola Coluccelli",
-        "Paolo Laporta",
-        "Gianluca Galzerano"
-      ],
-      "doi": "10.1109/JLT.2021.3138278",
-      "links": {
-        "doi": "https://doi.org/10.1109/JLT.2021.3138278",
-        "url": "https://doi.org/10.1109/JLT.2021.3138278"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 111767402,
-        "orcid_path": "/0000-0003-1850-2327/work/111767402"
-      }
-    },
-    {
-      "id": "doi-10-1109-jlt-2021-3138278-131192814",
-      "title": "Single-Frequency Dy:ZBLAN Fiber Laser Tunable in the Wavelength Range From 2.925 to 3.250 mu m",
-      "year": 2022,
-      "type": "journal-article",
-      "journal": "Journal of Lightwave Technology",
-      "venue": "Journal of Lightwave Technology",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Tang, Pinghua",
-        "Wang, Yuchen",
-        "Vicentini, Edoardo",
-        "Canella, Francesco",
-        "Molteni, Lisa Marta",
-        "Coluccelli, Nicola",
-        "Laporta, Paolo",
-        "Galzerano, Gianluca"
-      ],
-      "doi": "10.1109/JLT.2021.3138278",
-      "links": {
-        "doi": "https://doi.org/10.1109/JLT.2021.3138278",
-        "url": "https://publons.com/wos-op/publon/52529200/"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 131192814,
-        "orcid_path": "/0000-0003-1850-2327/work/131192814"
-      }
-    },
-    {
-      "id": "doi-10-17617-3-63",
-      "title": "Data supporting the plots in the article \"Dual-Comb Hyperspectral Digital Holography\" by E. Vicentini, Z. Wang, K. Van Gasse, T.W. H\u00e4nsch, N. Picqu\u00e9",
-      "year": 2021,
-      "type": "data-set",
-      "journal": "Edmond",
-      "venue": "Edmond",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Edoardo Vicentini",
-        "Zhenhai Wang",
-        "Kasper Van Gasse",
-        "Theodor H\u00e4nsch",
-        "Nathalie Picque"
-      ],
-      "doi": "10.17617/3.63",
-      "links": {
-        "doi": "https://doi.org/10.17617/3.63"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 172107798,
-        "orcid_path": "/0000-0003-1850-2327/work/172107798"
-      }
-    },
-    {
-      "id": "orcid-putcode-104477190",
-      "title": "Dual-comb digital holography with high spectral resolution",
-      "year": 2021,
-      "type": "conference-paper",
-      "journal": "Optics InfoBase Conference Papers",
-      "venue": "Optics InfoBase Conference Papers",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Vicentini, E.",
-        "Wang, Z.",
-        "van Gasse, K.",
-        "H\u00e4nsch, T.W.",
-        "Picqu\u00e9, N."
-      ],
-      "doi": "",
-      "links": {
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85120077414&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 104477190,
-        "orcid_path": "/0000-0003-1850-2327/work/104477190"
-      }
-    },
-    {
-      "id": "doi-10-1038-s41566-021-00892-x",
-      "title": "Dual-comb hyperspectral digital holography",
-      "year": 2021,
-      "type": "journal-article",
-      "journal": "Nature Photonics",
-      "venue": "Nature Photonics",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Edoardo Vicentini",
-        "Zhenhai Wang",
-        "Kasper Van Gasse",
-        "Theodor W. H\u00e4nsch",
-        "Nathalie Picqu\u00e9"
-      ],
-      "doi": "10.1038/s41566-021-00892-x",
-      "links": {
-        "doi": "https://doi.org/10.1038/s41566-021-00892-x",
-        "url": "https://doi.org/10.1038/s41566-021-00892-x"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103576600,
-        "orcid_path": "/0000-0003-1850-2327/work/103576600"
-      }
-    },
-    {
-      "id": "doi-10-1038-s41566-021-00892-x-103958340",
-      "title": "Dual-comb hyperspectral digital holography",
-      "year": 2021,
-      "type": "journal-article",
-      "journal": "Nature Photonics",
-      "venue": "Nature Photonics",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Vicentini, E.",
-        "Wang, Z.",
-        "Van Gasse, K.",
-        "H\u00e4nsch, T.W.",
-        "Picqu\u00e9, N."
-      ],
-      "doi": "10.1038/s41566-021-00892-x",
-      "links": {
-        "doi": "https://doi.org/10.1038/s41566-021-00892-x",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85119665624&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958340,
-        "orcid_path": "/0000-0003-1850-2327/work/103958340"
-      }
-    },
-    {
-      "id": "orcid-putcode-103958327",
-      "title": "Dual-Comb hyperspectral digital holography",
-      "year": 2021,
-      "type": "other",
-      "journal": "arXiv",
-      "venue": "arXiv",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Vicentini, E.",
-        "Wang, Z.",
-        "van Gasse, K.",
-        "H\u00e4nsch, T.W.",
-        "Picqu\u00e9, N."
-      ],
-      "doi": "",
-      "links": {
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85108295423&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958327,
-        "orcid_path": "/0000-0003-1850-2327/work/103958327"
-      }
-    },
-    {
-      "id": "orcid-putcode-100600790",
-      "title": "Dual-Comb Hyperspectral Digital Holography",
-      "year": 2021,
-      "type": "preprint",
-      "journal": "",
-      "venue": "",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [],
-      "doi": "",
-      "links": {},
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 100600790,
-        "orcid_path": "/0000-0003-1850-2327/work/100600790"
-      }
-    },
-    {
-      "id": "orcid-putcode-104477191",
-      "title": "Dual-comb spectroscopy with frequency modulation",
-      "year": 2021,
-      "type": "conference-paper",
-      "journal": "Optics InfoBase Conference Papers",
-      "venue": "Optics InfoBase Conference Papers",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Wang, Z.",
-        "Chao, X.",
-        "Huh, J.H.",
-        "Vicentini, E.",
-        "H\u00e4nsch, T.W.",
-        "Picqu\u00e9, N."
-      ],
-      "doi": "",
-      "links": {
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85120033917&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 104477191,
-        "orcid_path": "/0000-0003-1850-2327/work/104477191"
-      }
-    },
-    {
-      "id": "doi-10-1364-oe-428603",
-      "title": "Low-noise Yb:CALGO optical frequency comb",
-      "year": 2021,
-      "type": "journal-article",
-      "journal": "Optics Express",
-      "venue": "Optics Express",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Lisa M. Molteni",
-        "Francesco Canella",
-        "Federico Pirzio",
-        "Markus Betz",
-        "Edoardo Vicentini",
-        "Nicola Coluccelli",
-        "Giuliano Piccinno",
-        "Antoniangelo Agnesi",
-        "Paolo Laporta",
-        "Gianluca Galzerano"
-      ],
-      "doi": "10.1364/OE.428603",
-      "links": {
-        "doi": "https://doi.org/10.1364/OE.428603",
-        "url": "https://doi.org/10.1364/OE.428603"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 95179195,
-        "orcid_path": "/0000-0003-1850-2327/work/95179195"
-      }
-    },
-    {
-      "id": "doi-10-1364-oe-428603-103958334",
-      "title": "Low-noise Yb:CALGO optical frequency comb",
-      "year": 2021,
-      "type": "journal-article",
-      "journal": "Optics Express",
-      "venue": "Optics Express",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Molteni, L.M.",
-        "Canella, F.",
-        "Pirzio, F.",
-        "Betz, M.",
-        "Vicentini, E.",
-        "Coluccelli, N.",
-        "Piccinno, G.",
-        "Agnesi, A.",
-        "Laporta, P.",
-        "Galzerano, G."
-      ],
-      "doi": "10.1364/OE.428603",
-      "links": {
-        "doi": "https://doi.org/10.1364/OE.428603",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85107500263&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958334,
-        "orcid_path": "/0000-0003-1850-2327/work/103958334"
-      }
-    },
-    {
-      "id": "doi-10-1109-jlt-2021-3138278-107471715",
-      "title": "Single-frequency Dy:ZBLAN fiber laser tunable in the wavelength range from 2.925 to 3.250 m",
-      "year": 2021,
-      "type": "journal-article",
-      "journal": "Journal of Lightwave Technology",
-      "venue": "Journal of Lightwave Technology",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [],
-      "doi": "10.1109/jlt.2021.3138278",
-      "links": {
-        "doi": "https://doi.org/10.1109/jlt.2021.3138278",
-        "url": "http://dx.doi.org/10.1109/jlt.2021.3138278"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 107471715,
-        "orcid_path": "/0000-0003-1850-2327/work/107471715"
-      }
-    },
-    {
-      "id": "doi-10-1364-assl-2021-atu3a-7",
-      "title": "Synthesis and complete characterization of a low-noise Yb:CALGO Optical Frequency Comb",
-      "year": 2021,
-      "type": "conference-paper",
-      "journal": "Laser Congress 2021 (ASSL,LAC)",
-      "venue": "Laser Congress 2021 (ASSL,LAC)",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [],
-      "doi": "10.1364/assl.2021.atu3a.7",
-      "links": {
-        "doi": "https://doi.org/10.1364/assl.2021.atu3a.7",
-        "url": "http://dx.doi.org/10.1364/assl.2021.atu3a.7"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 107471756,
-        "orcid_path": "/0000-0003-1850-2327/work/107471756"
-      }
-    },
-    {
-      "id": "doi-10-1364-ol-431451",
-      "title": "Time-resolved dual-comb spectroscopy with a single electro-optic modulator",
-      "year": 2021,
-      "type": "journal-article",
-      "journal": "Optics Letters",
-      "venue": "Optics Letters",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Jeong Hyun Huh",
-        "Zaijun Chen",
-        "Edoardo Vicentini",
-        "Theodor W. H\u00e4nsch",
-        "Nathalie Picqu\u00e9"
-      ],
-      "doi": "10.1364/OL.431451",
-      "links": {
-        "doi": "https://doi.org/10.1364/OL.431451",
-        "url": "https://doi.org/10.1364/OL.431451"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 98158752,
-        "orcid_path": "/0000-0003-1850-2327/work/98158752"
-      }
-    },
-    {
-      "id": "doi-10-1364-ol-431451-103958337",
-      "title": "Time-resolved dual-comb spectroscopy with a single electro-optic modulator",
-      "year": 2021,
-      "type": "journal-article",
-      "journal": "Optics Letters",
-      "venue": "Optics Letters",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Huh, J.H.",
-        "Chen, Z.",
-        "Vicentini, E.",
-        "H\u00e4nsch, T.W.",
-        "Picqu\u00e9, N."
-      ],
-      "doi": "10.1364/OL.431451",
-      "links": {
-        "doi": "https://doi.org/10.1364/OL.431451",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85112313014&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958337,
-        "orcid_path": "/0000-0003-1850-2327/work/103958337"
-      }
-    },
-    {
-      "id": "orcid-putcode-103958326",
-      "title": "Time-resolved dual-comb spectroscopy with a single electro-optic modulator",
-      "year": 2021,
-      "type": "other",
-      "journal": "arXiv",
-      "venue": "arXiv",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Huh, J.H.",
-        "Chen, Z.",
-        "Vicentini, E.",
-        "H\u00e4nsch, T.W.",
-        "Picqu\u00e9, N."
-      ],
-      "doi": "",
-      "links": {
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85108120685&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958326,
-        "orcid_path": "/0000-0003-1850-2327/work/103958326"
-      }
-    },
-    {
-      "id": "doi-10-1364-ol-431451-134383263",
-      "title": "Time-resolved due comb spectroscopy with a single electro-optic modulator",
-      "year": 2021,
-      "type": "journal-article",
-      "journal": "Optics Letters",
-      "venue": "Optics Letters",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Huh, Jeong Hyun",
-        "Chen, Zaijun",
-        "Vicentini, Edoardo",
-        "Haensch, Theodor W.",
-        "Picque, Nathalie"
-      ],
-      "doi": "10.1364/OL.431451",
-      "links": {
-        "doi": "https://doi.org/10.1364/OL.431451",
-        "url": "https://publons.com/wos-op/publon/59445757/"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 134383263,
-        "orcid_path": "/0000-0003-1850-2327/work/134383263"
-      }
-    },
-    {
-      "id": "doi-10-1016-j-jqsrt-2020-106963-100555897",
-      "title": "Absolute frequency metrology of the CHF3 8.6-\u00b5m ro-vibrational spectrum at 10\u221211 level",
-      "year": 2020,
-      "type": "journal-article",
-      "journal": "Journal of Quantitative Spectroscopy and Radiative Transfer",
-      "venue": "Journal of Quantitative Spectroscopy and Radiative Transfer",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [],
-      "doi": "10.1016/j.jqsrt.2020.106963",
-      "links": {
-        "doi": "https://doi.org/10.1016/j.jqsrt.2020.106963",
-        "url": "http://dx.doi.org/10.1016/j.jqsrt.2020.106963"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 100555897,
-        "orcid_path": "/0000-0003-1850-2327/work/100555897"
-      }
-    },
-    {
-      "id": "doi-10-1016-j-jqsrt-2020-106963",
-      "title": "Absolute frequency metrology of the CHF<inf>3</inf> 8.6-\u00b5m ro-vibrational spectrum at 10<sup>\u221211</sup> level",
-      "year": 2020,
-      "type": "journal-article",
-      "journal": "Journal of Quantitative Spectroscopy and Radiative Transfer",
-      "venue": "Journal of Quantitative Spectroscopy and Radiative Transfer",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Vicentini, E.",
-        "Maddaloni, P.",
-        "Aiello, R.",
-        "Gambetta, A.",
-        "Coluccelli, N.",
-        "Molteni, L.M.",
-        "Castrillo, A.",
-        "Gianfrani, L.",
-        "De Natale, P.",
-        "Laporta, P.",
-        "Galzerano, G."
-      ],
-      "doi": "10.1016/j.jqsrt.2020.106963",
-      "links": {
-        "doi": "https://doi.org/10.1016/j.jqsrt.2020.106963",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85082968346&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958342,
-        "orcid_path": "/0000-0003-1850-2327/work/103958342"
-      }
-    },
-    {
-      "id": "doi-10-1364-ol-401265",
-      "title": "Absolute frequency stabilization of a QCL at 8.6 \u00b5m by modulation transfer spectroscopy",
-      "year": 2020,
-      "type": "journal-article",
-      "journal": "Optics Letters",
-      "venue": "Optics Letters",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Edoardo Vicentini",
-        "Alessio Gambetta",
-        "Nicola Coluccelli",
-        "Valentina Di Sarno",
-        "Pasquale Maddaloni",
-        "Paolo De Natale",
-        "Antonio Castrillo",
-        "Livio Gianfrani",
-        "Paolo Laporta",
-        "Gianluca Galzerano"
-      ],
-      "doi": "10.1364/OL.401265",
-      "links": {
-        "doi": "https://doi.org/10.1364/OL.401265",
-        "url": "https://doi.org/10.1364/OL.401265"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 86027800,
-        "orcid_path": "/0000-0003-1850-2327/work/86027800"
-      }
-    },
-    {
-      "id": "doi-10-1364-ol-401265-103958335",
-      "title": "Absolute frequency stabilization of a QCL at 8.6 \u00b5m by modulation transfer spectroscopy",
-      "year": 2020,
-      "type": "journal-article",
-      "journal": "Optics Letters",
-      "venue": "Optics Letters",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Vicentini, E.",
-        "Gambetta, A.",
-        "Coluccelli, N.",
-        "Sarno, V.D.",
-        "Maddaloni, P.",
-        "de Natale, P.",
-        "Castrillo, A.",
-        "Gianfrani, L.",
-        "Laporta, P.",
-        "Galzerano, G."
-      ],
-      "doi": "10.1364/OL.401265",
-      "links": {
-        "doi": "https://doi.org/10.1364/OL.401265",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85090182326&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958335,
-        "orcid_path": "/0000-0003-1850-2327/work/103958335"
-      }
-    },
-    {
-      "id": "doi-10-1109-tim-2020-3001369",
-      "title": "Accurate Measurement of Optical Resonator Finesse",
-      "year": 2020,
-      "type": "journal-article",
-      "journal": "IEEE Transactions on Instrumentation and Measurement",
-      "venue": "IEEE Transactions on Instrumentation and Measurement",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Gianluca Galzerano",
-        "Edoardo Suerra",
-        "Dario Giannotti",
-        "Francesco Canella",
-        "Edoardo Vicentini",
-        "Simone Cialdi"
-      ],
-      "doi": "10.1109/TIM.2020.3001369",
-      "links": {
-        "doi": "https://doi.org/10.1109/TIM.2020.3001369",
-        "url": "https://doi.org/10.1109/TIM.2020.3001369"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 86027799,
-        "orcid_path": "/0000-0003-1850-2327/work/86027799"
-      }
-    },
-    {
-      "id": "doi-10-1109-tim-2020-3001369-103958336",
-      "title": "Accurate Measurement of Optical Resonator Finesse",
-      "year": 2020,
-      "type": "journal-article",
-      "journal": "IEEE Transactions on Instrumentation and Measurement",
-      "venue": "IEEE Transactions on Instrumentation and Measurement",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Galzerano, G.",
-        "Suerra, E.",
-        "Giannotti, D.",
-        "Canella, F.",
-        "Vicentini, E.",
-        "Cialdi, S."
-      ],
-      "doi": "10.1109/TIM.2020.3001369",
-      "links": {
-        "doi": "https://doi.org/10.1109/TIM.2020.3001369",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85093932755&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958336,
-        "orcid_path": "/0000-0003-1850-2327/work/103958336"
-      }
-    },
-    {
-      "id": "orcid-putcode-103958328",
-      "title": "An on-chip III-V-semiconductor-on-silicon laser frequency comb for gas-phase molecular spectroscopy in real-time",
-      "year": 2020,
-      "type": "other",
-      "journal": "arXiv",
-      "venue": "arXiv",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "van Gasse, K.",
-        "Chen, Z.",
-        "Vicentini, E.",
-        "Huh, J.",
-        "Poelman, S.",
-        "Wang, Z.",
-        "Roelkens, G.",
-        "H\u00e4nsch, T.W.",
-        "Kuyken, B.",
-        "Picqu\u00e9, N."
-      ],
-      "doi": "",
-      "links": {
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85095139859&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958328,
-        "orcid_path": "/0000-0003-1850-2327/work/103958328"
-      }
-    },
-    {
-      "id": "orcid-putcode-100600836",
-      "title": "An on-chip III-V-semiconductor-on-silicon laser frequency comb for gas-phase molecular spectroscopy in real-time",
-      "year": 2020,
-      "type": "preprint",
-      "journal": "",
-      "venue": "",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [],
-      "doi": "",
-      "links": {},
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 100600836,
-        "orcid_path": "/0000-0003-1850-2327/work/100600836"
-      }
-    },
-    {
-      "id": "doi-10-1364-ol-386429-100600308",
-      "title": "Coherent mid-infrared supercontinuum generation in tapered suspended-core As39Se61 fibers pumped by a few-optical-cycle Cr:ZnSe laser",
-      "year": 2020,
-      "type": "journal-article",
-      "journal": "Optics Letters",
-      "venue": "Optics Letters",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [],
-      "doi": "10.1364/ol.386429",
-      "links": {
-        "doi": "https://doi.org/10.1364/ol.386429",
-        "url": "http://dx.doi.org/10.1364/ol.386429"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 100600308,
-        "orcid_path": "/0000-0003-1850-2327/work/100600308"
-      }
-    },
-    {
-      "id": "doi-10-1364-ol-386429",
-      "title": "Coherent mid-infrared supercontinuum generation in tapered suspended-core As<inf>39</inf>Se<inf>61</inf> fibers pumped by a few-optical-cycle Cr:ZnSe laser",
-      "year": 2020,
-      "type": "journal-article",
-      "journal": "Optics Letters",
-      "venue": "Optics Letters",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Leonov, S.O.",
-        "Wang, Y.",
-        "Shiryaev, V.S.",
-        "Snopatin, G.E.",
-        "Stepanov, B.S.",
-        "Plotnichenko, V.G.",
-        "Vicentini, E.",
-        "Gambetta, A.",
-        "Coluccelli, N.",
-        "Svelto, C.",
-        "Laporta, P.",
-        "Galzerano, G."
-      ],
-      "doi": "10.1364/OL.386429",
-      "links": {
-        "doi": "https://doi.org/10.1364/OL.386429",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85081388915&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958338,
-        "orcid_path": "/0000-0003-1850-2327/work/103958338"
-      }
-    },
-    {
-      "id": "doi-10-17617-3-4a",
-      "title": "Data for the article \"An on-chip III-V-semiconductor-on-silicon laser frequency comb for gas-phase molecular spectroscopy in real-time\"",
-      "year": 2020,
-      "type": "data-set",
-      "journal": "Edmond",
-      "venue": "Edmond",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Kasper Van Gasse",
-        "Zaijun Chen",
-        "Edoardo Vicentini",
-        "Jeonghyun Huh",
-        "Stijn Poelman",
-        "Gunther Roelkens",
-        "Zhechao Wang",
-        "Theodor W. H\u00e4nsch",
-        "Bart Kuyken",
-        "Nathalie Picqu\u00e9"
-      ],
-      "doi": "10.17617/3.4a",
-      "links": {
-        "doi": "https://doi.org/10.17617/3.4a"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 172107840,
-        "orcid_path": "/0000-0003-1850-2327/work/172107840"
-      }
-    },
-    {
-      "id": "doi-10-1103-physreva-102-033510",
-      "title": "Direct-frequency-comb spectroscopy by a scanning Fabry-P\u00e9rot microcavity resonator",
-      "year": 2020,
-      "type": "journal-article",
-      "journal": "Physical Review A",
-      "venue": "Physical Review A",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Vicentini, E.",
-        "Gambetta, A.",
-        "Coluccelli, N.",
-        "Wang, Y.",
-        "Laporta, P.",
-        "Galzerano, G."
-      ],
-      "doi": "10.1103/PhysRevA.102.033510",
-      "links": {
-        "doi": "https://doi.org/10.1103/PhysRevA.102.033510",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85092578394&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958345,
-        "orcid_path": "/0000-0003-1850-2327/work/103958345"
-      }
-    },
-    {
-      "id": "doi-10-1103-physreva-102-033510-100555882",
-      "title": "Direct-frequency-comb spectroscopy by a scanning Fabry-P\u00e9rot microcavity resonator",
-      "year": 2020,
-      "type": "journal-article",
-      "journal": "Physical Review A",
-      "venue": "Physical Review A",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [],
-      "doi": "10.1103/physreva.102.033510",
-      "links": {
-        "doi": "https://doi.org/10.1103/physreva.102.033510",
-        "url": "http://dx.doi.org/10.1103/physreva.102.033510"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 100555882,
-        "orcid_path": "/0000-0003-1850-2327/work/100555882"
-      }
-    },
-    {
-      "id": "orcid-putcode-103958330",
-      "title": "Dual-comb spectroscopy based on single electro-optic modulation",
-      "year": 2020,
-      "type": "conference-paper",
-      "journal": "Optics InfoBase Conference Papers",
-      "venue": "Optics InfoBase Conference Papers",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Huh, J.H.",
-        "Chen, Z.",
-        "Vicentini, E.",
-        "H\u00e4nsch, T.W.",
-        "Picqu\u00e9, N."
-      ],
-      "doi": "",
-      "links": {
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85118800199&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958330,
-        "orcid_path": "/0000-0003-1850-2327/work/103958330"
-      }
-    },
-    {
-      "id": "doi-10-1364-ls-2020-lm5f-3",
-      "title": "Dual-Comb Spectroscopy based on Single Electro-Optic Modulation",
-      "year": 2020,
-      "type": "conference-paper",
-      "journal": "Frontiers in Optics / Laser Science",
-      "venue": "Frontiers in Optics / Laser Science",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [],
-      "doi": "10.1364/ls.2020.lm5f.3",
-      "links": {
-        "doi": "https://doi.org/10.1364/ls.2020.lm5f.3",
-        "url": "http://dx.doi.org/10.1364/ls.2020.lm5f.3"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 100601475,
-        "orcid_path": "/0000-0003-1850-2327/work/100601475"
-      }
-    },
-    {
-      "id": "doi-10-1364-ol-404832",
-      "title": "Fiber laser system for standoff coherent Raman spectroscopy",
-      "year": 2020,
-      "type": "journal-article",
-      "journal": "Optics Letters",
-      "venue": "Optics Letters",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Edoardo Vicentini",
-        "Alessio Gambetta",
-        "Gianluca Galzerano",
-        "Paolo Laporta",
-        "Kelly Curtis",
-        "Kenneth McEwan",
-        "Christopher R. Howle",
-        "Nicola Coluccelli"
-      ],
-      "doi": "10.1364/OL.404832",
-      "links": {
-        "doi": "https://doi.org/10.1364/OL.404832",
-        "url": "https://doi.org/10.1364/OL.404832"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 86027801,
-        "orcid_path": "/0000-0003-1850-2327/work/86027801"
-      }
-    },
-    {
-      "id": "doi-10-1364-ol-404832-103958333",
-      "title": "Fiber laser system for standoff coherent Raman spectroscopy",
-      "year": 2020,
-      "type": "journal-article",
-      "journal": "Optics Letters",
-      "venue": "Optics Letters",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Vicentini, E.",
-        "Gambetta, A.",
-        "Galzerano, G.",
-        "Laporta, P.",
-        "Curtis, K.",
-        "McEwan, K.",
-        "Howle, C.R.",
-        "Coluccelli, N."
-      ],
-      "doi": "10.1364/OL.404832",
-      "links": {
-        "doi": "https://doi.org/10.1364/OL.404832",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85095405602&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958333,
-        "orcid_path": "/0000-0003-1850-2327/work/103958333"
-      }
-    },
-    {
-      "id": "doi-10-1364-cleo-at-2020-jth4a-8",
-      "title": "High-resolution dual-comb gas-phase spectroscopy with a mode-locked laser on a photonic chip",
-      "year": 2020,
-      "type": "conference-paper",
-      "journal": "Optics InfoBase Conference Papers",
-      "venue": "Optics InfoBase Conference Papers",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Chen, Z.",
-        "van Gasse, K.",
-        "Vicentini, E.",
-        "Huh, J.",
-        "Poelman, S.",
-        "Wang, Z.",
-        "Roelkens, G.",
-        "H\u00e4nsch, T.W.",
-        "Kuyken, B.",
-        "Picqu\u00e9, N."
-      ],
-      "doi": "10.1364/CLEO_AT.2020.JTh4A.8",
-      "links": {
-        "doi": "https://doi.org/10.1364/CLEO_AT.2020.JTh4A.8",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85095110000&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958344,
-        "orcid_path": "/0000-0003-1850-2327/work/103958344"
-      }
-    },
-    {
-      "id": "doi-10-1364-cleo-at-2020-jth4a-8-103958681",
-      "title": "High-resolution dual-comb gas-phase spectroscopy with a mode-locked laser on a photonic chip",
-      "year": 2020,
-      "type": "conference-paper",
-      "journal": "Optics InfoBase Conference Papers",
-      "venue": "Optics InfoBase Conference Papers",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Chen, Z.",
-        "van Gasse, K.",
-        "Vicentini, E.",
-        "Huh, J.",
-        "Poelman, S.",
-        "Wang, Z.",
-        "Roelkens, G.",
-        "H\u00e4nsch, T.W.",
-        "Kuyken, B.",
-        "Picqu\u00e9, N."
-      ],
-      "doi": "10.1364/CLEO_AT.2020.JTh4A.8",
-      "links": {
-        "doi": "https://doi.org/10.1364/CLEO_AT.2020.JTh4A.8",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85095110000&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958681,
-        "orcid_path": "/0000-0003-1850-2327/work/103958681"
-      }
-    },
-    {
-      "id": "doi-10-1364-cleo-at-2020-jth4a-8-100600667",
-      "title": "High-resolution dual-comb gas-phase spectroscopy with a mode-locked laser on a photonic chip",
-      "year": 2020,
-      "type": "conference-paper",
-      "journal": "Conference on Lasers and Electro-Optics",
-      "venue": "Conference on Lasers and Electro-Optics",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [],
-      "doi": "10.1364/cleo_at.2020.jth4a.8",
-      "links": {
-        "doi": "https://doi.org/10.1364/cleo_at.2020.jth4a.8",
-        "url": "http://dx.doi.org/10.1364/cleo_at.2020.jth4a.8"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 100600667,
-        "orcid_path": "/0000-0003-1850-2327/work/100600667"
-      }
-    },
-    {
-      "id": "orcid-putcode-103958329",
-      "title": "High-Resolution Dual-Comb Gas-Phase Spectroscopy with a Mode-Locked Laser on a Photonic Chip",
-      "year": 2020,
-      "type": "conference-paper",
-      "journal": "Conference Proceedings - Lasers and Electro-Optics Society Annual Meeting-LEOS",
-      "venue": "Conference Proceedings - Lasers and Electro-Optics Society Annual Meeting-LEOS",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Chen, Z.",
-        "Van Gasse, K.",
-        "Vicentini, E.",
-        "Huh, J.",
-        "Poelman, S.",
-        "Wang, Z.",
-        "Roelkens, G.",
-        "Hansch, T.W.",
-        "Kuyken, B.",
-        "Picque, N."
-      ],
-      "doi": "",
-      "links": {
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85091628626&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958329,
-        "orcid_path": "/0000-0003-1850-2327/work/103958329"
-      }
-    },
-    {
-      "id": "orcid-putcode-103958331",
-      "title": "High-spectral-resolution imaging spectroscopy with a dual-comb interferometer",
-      "year": 2020,
-      "type": "conference-paper",
-      "journal": "Optics InfoBase Conference Papers",
-      "venue": "Optics InfoBase Conference Papers",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Vicentini, E.",
-        "Chen, Z.",
-        "Huh, J.H.",
-        "Galzerano, G.",
-        "H\u00e4nsch, T.W.",
-        "Picqu\u00e9, N."
-      ],
-      "doi": "",
-      "links": {
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85108278683&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958331,
-        "orcid_path": "/0000-0003-1850-2327/work/103958331"
-      }
-    },
-    {
-      "id": "doi-10-1364-oe-385583",
-      "title": "Nonlinear pulse compression to 22 fs at 15.6 \u00b5J by an all-solid-state multipass approach",
-      "year": 2020,
-      "type": "journal-article",
-      "journal": "Optics Express",
-      "venue": "Optics Express",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Vicentini, E.",
-        "Wang, Y.",
-        "Gatti, D.",
-        "Gambetta, A.",
-        "Laporta, P.",
-        "Galzerano, G.",
-        "Curtis, K.",
-        "McEwan, K.",
-        "Howle, C.R.",
-        "Coluccelli, N."
-      ],
-      "doi": "10.1364/OE.385583",
-      "links": {
-        "doi": "https://doi.org/10.1364/OE.385583",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85079340740&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 70513539,
-        "orcid_path": "/0000-0003-1850-2327/work/70513539"
-      }
-    },
-    {
-      "id": "doi-10-1364-fio-2020-fw7b-3",
-      "title": "Precise mid-infrared dual-comb spectroscopy of ethylene",
-      "year": 2020,
-      "type": "conference-paper",
-      "journal": "Optics InfoBase Conference Papers",
-      "venue": "Optics InfoBase Conference Papers",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Wang, Z.",
-        "Chen, Z.",
-        "Chao, X.",
-        "Vicentini, E.",
-        "H\u00e4nsch, T.W.",
-        "Picqu\u00e9, N."
-      ],
-      "doi": "10.1364/FIO.2020.FW7B.3",
-      "links": {
-        "doi": "https://doi.org/10.1364/FIO.2020.FW7B.3",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85106007787&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958343,
-        "orcid_path": "/0000-0003-1850-2327/work/103958343"
-      }
-    },
-    {
-      "id": "doi-10-1117-12-2518847",
-      "title": "Fiber-lasers for coherent Raman detection of toxic chemical hazards",
-      "year": 2019,
-      "type": "conference-paper",
-      "journal": "Proceedings of SPIE - The International Society for Optical Engineering",
-      "venue": "Proceedings of SPIE - The International Society for Optical Engineering",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Coluccelli, N.",
-        "Gambetta, A.",
-        "Vicentini, E.",
-        "Laporta, P.",
-        "McEwan, K.",
-        "Howle, C.R."
-      ],
-      "doi": "10.1117/12.2518847",
-      "links": {
-        "doi": "https://doi.org/10.1117/12.2518847",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85072381906&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 70513541,
-        "orcid_path": "/0000-0003-1850-2327/work/70513541"
-      }
-    },
-    {
-      "id": "doi-10-1109-cleoe-eqec-2019-8871782",
-      "title": "Octave-spanning high-repetition-rate mid-IR supercontinuum for frequency comb synthesis",
-      "year": 2019,
-      "type": "conference-paper",
-      "journal": "2019 Conference on Lasers and Electro-Optics Europe and European Quantum Electronics Conference, CLEO/Europe-EQEC 2019",
-      "venue": "2019 Conference on Lasers and Electro-Optics Europe and European Quantum Electronics Conference, CLEO/Europe-EQEC 2019",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Wang, Y.",
-        "Leonov, S.O.",
-        "Shiryaev, V.S.",
-        "Snopatin, G.E.",
-        "Stepanov, B.S.",
-        "Plotnichenko, V.G.",
-        "Karasik, V.E.",
-        "Vicentini, E.",
-        "Gambetta, A.",
-        "Coluccelli, N.",
-        "Svelto, C.",
-        "Laporta, P.",
-        "Galzerano, G."
-      ],
-      "doi": "10.1109/CLEOE-EQEC.2019.8871782",
-      "links": {
-        "doi": "https://doi.org/10.1109/CLEOE-EQEC.2019.8871782",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85074654857&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 70513540,
-        "orcid_path": "/0000-0003-1850-2327/work/70513540"
-      }
-    },
-    {
-      "id": "orcid-putcode-103958332",
-      "title": "Octave-spanning high-repetition-rate mid-IR supercontinuum for frequency comb synthesis",
-      "year": 2019,
-      "type": "conference-paper",
-      "journal": "Optics InfoBase Conference Papers",
-      "venue": "Optics InfoBase Conference Papers",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Wang, Y.",
-        "Leonov, S.O.",
-        "Shiryaev, V.S.",
-        "Snopatin, G.E.",
-        "Stepanov, B.S.",
-        "Plotnichenko, V.G.",
-        "Karasik, V.E.",
-        "Vicentini, E.",
-        "Gambetta, A.",
-        "Coluccelli, N.",
-        "Svelto, C.",
-        "Laporta, P.",
-        "Galzerano, G."
-      ],
-      "doi": "",
-      "links": {
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85084534824&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958332,
-        "orcid_path": "/0000-0003-1850-2327/work/103958332"
-      }
-    },
-    {
-      "id": "doi-10-1109-cleoe-eqec-2019-8871782-103958665",
-      "title": "Octave-spanning high-repetition-rate mid-IR supercontinuum for frequency comb synthesis",
-      "year": 2019,
-      "type": "conference-paper",
-      "journal": "2019 Conference on Lasers and Electro-Optics Europe and European Quantum Electronics Conference, CLEO/Europe-EQEC 2019",
-      "venue": "2019 Conference on Lasers and Electro-Optics Europe and European Quantum Electronics Conference, CLEO/Europe-EQEC 2019",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Wang, Y.",
-        "Leonov, S.O.",
-        "Shiryaev, V.S.",
-        "Snopatin, G.E.",
-        "Stepanov, B.S.",
-        "Plotnichenko, V.G.",
-        "Karasik, V.E.",
-        "Vicentini, E.",
-        "Gambetta, A.",
-        "Coluccelli, N.",
-        "Svelto, C.",
-        "Laporta, P.",
-        "Galzerano, G."
-      ],
-      "doi": "10.1109/CLEOE-EQEC.2019.8871782",
-      "links": {
-        "doi": "https://doi.org/10.1109/CLEOE-EQEC.2019.8871782",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85074654857&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 103958665,
-        "orcid_path": "/0000-0003-1850-2327/work/103958665"
-      }
-    },
-    {
-      "id": "doi-10-1364-oe-26-018855",
-      "title": "Broadband fourier-transform coherent raman spectroscopy with an ytterbium fiber laser",
-      "year": 2018,
-      "type": "journal-article",
-      "journal": "Optics Express",
-      "venue": "Optics Express",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Coluccelli, N.",
-        "Vicentini, E.",
-        "Gambetta, A.",
-        "Howle, C.R.",
-        "McEwan, K.",
-        "Laporta, P.",
-        "Galzerano, G."
-      ],
-      "doi": "10.1364/OE.26.018855",
-      "links": {
-        "doi": "https://doi.org/10.1364/OE.26.018855",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85050410162&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 70513535,
-        "orcid_path": "/0000-0003-1850-2327/work/70513535"
-      }
-    },
-    {
-      "id": "doi-10-15278-isms-2018-wa08",
-      "title": "High-resolution and ultra-broadband direct-comb absolute-spectroscopy by means of the scanning micro-cavity resonator (SMART) technique",
-      "year": 2018,
-      "type": "conference-paper",
-      "journal": "Proceedings of the 73rd International Symposium on Molecular Spectroscopy",
-      "venue": "Proceedings of the 73rd International Symposium on Molecular Spectroscopy",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [],
-      "doi": "10.15278/isms.2018.wa08",
-      "links": {
-        "doi": "https://doi.org/10.15278/isms.2018.wa08",
-        "url": "http://dx.doi.org/10.15278/isms.2018.wa08"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 100600057,
-        "orcid_path": "/0000-0003-1850-2327/work/100600057"
-      }
-    },
-    {
-      "id": "doi-10-1016-j-jqsrt-2018-06-013",
-      "title": "Rovibrational fine structure and transition dipole moment of CF<inf>3</inf>H by frequency-comb-assisted saturated spectroscopy at 8.6 \u00b5m",
-      "year": 2018,
-      "type": "journal-article",
-      "journal": "Journal of Quantitative Spectroscopy and Radiative Transfer",
-      "venue": "Journal of Quantitative Spectroscopy and Radiative Transfer",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Vicentini, E.",
-        "Gambetta, A.",
-        "Coluccelli, N.",
-        "Fasci, E.",
-        "Castrillo, A.",
-        "Gianfrani, L.",
-        "Di Sarno, V.",
-        "Maddaloni, P.",
-        "Ceausu-Velcescu, A.",
-        "De Natale, P.",
-        "Wang, Y.",
-        "Fernandez, T.T.",
-        "Laporta, P.",
-        "Galzerano, G."
-      ],
-      "doi": "10.1016/j.jqsrt.2018.06.013",
-      "links": {
-        "doi": "https://doi.org/10.1016/j.jqsrt.2018.06.013",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85049078121&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 70513538,
-        "orcid_path": "/0000-0003-1850-2327/work/70513538"
-      }
-    },
-    {
-      "id": "doi-10-1063-1-5025135",
-      "title": "Versatile mid-infrared frequency-comb referenced sub-Doppler spectrometer",
-      "year": 2018,
-      "type": "journal-article",
-      "journal": "APL Photonics",
-      "venue": "APL Photonics",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Gambetta, A.",
-        "Vicentini, E.",
-        "Coluccelli, N.",
-        "Wang, Y.",
-        "Fernandez, T.T.",
-        "Maddaloni, P.",
-        "De Natale, P.",
-        "Castrillo, A.",
-        "Gianfrani, L.",
-        "Laporta, P.",
-        "Galzerano, G."
-      ],
-      "doi": "10.1063/1.5025135",
-      "links": {
-        "doi": "https://doi.org/10.1063/1.5025135",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85049107822&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 70513537,
-        "orcid_path": "/0000-0003-1850-2327/work/70513537"
-      }
-    },
-    {
-      "id": "doi-10-1364-ol-42-001911",
-      "title": "Absolute frequency measurements of CHF<inf>3</inf> Doppler-free ro-vibrational transitions at 8.6 \u03bcm",
-      "year": 2017,
-      "type": "journal-article",
-      "journal": "Optics Letters",
-      "venue": "Optics Letters",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Gambetta, A.",
-        "Vicentini, E.",
-        "Wang, Y.",
-        "Coluccelli, N.",
-        "Fasci, E.",
-        "Gianfrani, L.",
-        "Castrillo, A.",
-        "Di Sarno, V.",
-        "Santamaria, L.",
-        "Maddaloni, P.",
-        "De Natale, P.",
-        "Laporta, P.",
-        "Galzerano, G."
-      ],
-      "doi": "10.1364/OL.42.001911",
-      "links": {
-        "doi": "https://doi.org/10.1364/OL.42.001911",
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85019179464&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 70513536,
-        "orcid_path": "/0000-0003-1850-2327/work/70513536"
-      }
-    },
-    {
-      "id": "orcid-putcode-70513534",
-      "title": "Metrology-grade sub-Doppler spectroscopy of CHF3 at 8.6 \u03bcm",
-      "year": 2017,
-      "type": "conference-paper",
-      "journal": "Optics InfoBase Conference Papers",
-      "venue": "Optics InfoBase Conference Papers",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "publisher": "",
-      "authors": [
-        "Gambetta, A.",
-        "Vicentini, E.",
-        "Wang, Y.",
-        "Coluccelli, N.",
-        "Fernandez, T.T.",
-        "Fasci, E.",
-        "Castrillo, A.",
-        "Gianfrani, L.",
-        "Santamaria, L.",
-        "Di Sarno, V.D.",
-        "Maddaloni, P.",
-        "Laporta, P.",
-        "Galzerano, G."
-      ],
-      "doi": "",
-      "links": {
-        "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85039783113&partnerID=MN8TOARS"
-      },
-      "tags": [],
-      "selected": false,
-      "my_role": "",
-      "source": {
-        "orcid_putcode": 70513534,
-        "orcid_path": "/0000-0003-1850-2327/work/70513534"
-      }
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
     }
-  ]
-}
+  },
+  {
+    "openalex_id": "https://openalex.org/W4417454619",
+    "openalex_url": "https://openalex.org/W4417454619",
+    "title": "Real-space observation of flat-band ultrastrong coupling between optical phonons and surface plasmon polaritons",
+    "authors": [
+      "Edoardo Vicentini",
+      "Xabier Arrieta",
+      "Martin Schnell",
+      "Nicolas Pajusco",
+      "Felix Begemann",
+      "M. Burillo",
+      "Maria Ramos",
+      "Andrei Bylinkin",
+      "Rub\u00e9n Esteban",
+      "Javier Aizpurua",
+      "Rainer Hillenbrand"
+    ],
+    "journal": "",
+    "year": 2025,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.1038/s41563-025-02412-6",
+    "doi_url": "https://doi.org/10.1038/s41563-025-02412-6",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W7116425985",
+    "openalex_url": "https://openalex.org/W7116425985",
+    "title": "Real-space observation of flat-band ultrastrong coupling between optical phonons and surface plasmon polaritons",
+    "authors": [
+      "Edoardo Vicentini",
+      "Xabier Arrieta",
+      "Martin Schnell",
+      "Nicolas Pajusco",
+      "Felix Begemann",
+      "Maria Barra Burillo",
+      "M. A. Ramos",
+      "Andrei Bylinkin",
+      "Ruben Esteban",
+      "Javier Aizpurua",
+      "Rainer Hillenbrand"
+    ],
+    "journal": "",
+    "year": 2025,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.5281/zenodo.17599547",
+    "doi_url": "https://doi.org/10.5281/zenodo.17599547",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W7116461325",
+    "openalex_url": "https://openalex.org/W7116461325",
+    "title": "Real-space observation of flat-band ultrastrong coupling between optical phonons and surface plasmon polaritons",
+    "authors": [
+      "Edoardo Vicentini",
+      "Xabier Arrieta",
+      "Martin Schnell",
+      "Nicolas Pajusco",
+      "Felix Begemann",
+      "Maria Barra Burillo",
+      "M. A. Ramos",
+      "Andrei Bylinkin",
+      "Ruben Esteban",
+      "Javier Aizpurua",
+      "Rainer Hillenbrand"
+    ],
+    "journal": "",
+    "year": 2025,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.5281/zenodo.17599548",
+    "doi_url": "https://doi.org/10.5281/zenodo.17599548",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W7124169504",
+    "openalex_url": "https://openalex.org/W7124169504",
+    "title": "s-SNOM Visualization of Plasmon Polariton Waves Traversing the Channel of a Graphene Field-effect Transistor",
+    "authors": [
+      "Andrei Bylinkin",
+      "Elham Talvari",
+      "Edoardo Vicentini",
+      "Florian Ludwig",
+      "J. A. Delgado-Notario",
+      "Rainer Hillenbrand",
+      "Hartmut G. Roskos"
+    ],
+    "journal": "",
+    "year": 2025,
+    "volume": "",
+    "issue": "",
+    "pages": "1-2",
+    "doi": "10.1109/irmmw-thz61557.2025.11320063",
+    "doi_url": "https://doi.org/10.1109/irmmw-thz61557.2025.11320063",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W4402263241",
+    "openalex_url": "https://openalex.org/W4402263241",
+    "title": "Microcomb-Based Digital Holography",
+    "authors": [
+      "Stephan Amann",
+      "Edoardo Vicentini",
+      "Bingxin Xu",
+      "Yang He",
+      "Theodor W. H\u00e4nsch",
+      "Qiang Lin",
+      "Kerry J. Vahala",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2024,
+    "volume": "",
+    "issue": "",
+    "pages": "SF2F.4-SF2F.4",
+    "doi": "10.1364/cleo_si.2024.sf2f.4",
+    "doi_url": "https://doi.org/10.1364/cleo_si.2024.sf2f.4",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W4387738691",
+    "openalex_url": "https://openalex.org/W4387738691",
+    "title": "Digital holography with microcombs",
+    "authors": [
+      "Stephan Amann",
+      "Bingxin Xu",
+      "Yang He",
+      "Edoardo Vicentini",
+      "Theodor W. H\u00e4nsch",
+      "Qiang Lin",
+      "Kerry J. Vahala",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2023,
+    "volume": "287",
+    "issue": "",
+    "pages": "07012-07012",
+    "doi": "10.1051/epjconf/202328707012",
+    "doi_url": "https://doi.org/10.1051/epjconf/202328707012",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W4377096925",
+    "openalex_url": "https://openalex.org/W4377096925",
+    "title": "High-resolution mid-infrared spectroscopy based on ultrafast Cr:ZnSe laser",
+    "authors": [
+      "Edoardo Vicentini",
+      "Alessio Gambetta",
+      "Francesco Canella",
+      "Nicola Coluccelli",
+      "P. Laporta",
+      "G. Galzerano"
+    ],
+    "journal": "",
+    "year": 2023,
+    "volume": "31",
+    "issue": "13",
+    "pages": "21482-21482",
+    "doi": "10.1364/oe.491397",
+    "doi_url": "https://doi.org/10.1364/oe.491397",
+    "citations_total": 4,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        2,
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W4318161806",
+    "openalex_url": "https://openalex.org/W4318161806",
+    "title": "Identification of weak molecular absorption in single-wavelength s-SNOM images",
+    "authors": [
+      "Iris Niehues",
+      "Lars Mester",
+      "Edoardo Vicentini",
+      "Daniel Wigger",
+      "Martin Schnell",
+      "Rainer Hillenbrand"
+    ],
+    "journal": "",
+    "year": 2023,
+    "volume": "31",
+    "issue": "4",
+    "pages": "7012-7012",
+    "doi": "10.1364/oe.483804",
+    "doi_url": "https://doi.org/10.1364/oe.483804",
+    "citations_total": 10,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        1,
+        4,
+        5,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W4380484924",
+    "openalex_url": "https://openalex.org/W4380484924",
+    "title": "Pseudoheterodyne interferometry for multicolor near-field imaging",
+    "authors": [
+      "Edoardo Vicentini",
+      "Wiwat Nuansing",
+      "Iris Niehues",
+      "Ib\u00e1n Amenabar",
+      "Alexander M. Bittner",
+      "Rainer Hillenbrand",
+      "Martin Schnell"
+    ],
+    "journal": "",
+    "year": 2023,
+    "volume": "31",
+    "issue": "14",
+    "pages": "22308-22308",
+    "doi": "10.1364/oe.492213",
+    "doi_url": "https://doi.org/10.1364/oe.492213",
+    "citations_total": 4,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        3,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W4368374237",
+    "openalex_url": "https://openalex.org/W4368374237",
+    "title": "Real-space observation of ultraconfined in-plane anisotropic acoustic terahertz plasmon polaritons",
+    "authors": [
+      "S Chen",
+      "Pengliang Leng",
+      "Andrea Kone\u010dn\u00e1",
+      "Evgeny Modin",
+      "Martin Gutierrez\u2010Amigo",
+      "Edoardo Vicentini",
+      "Beatriz Mart\u00edn\u2010Garc\u00eda",
+      "Mar\u00eda Barra\u2010Burillo",
+      "Iris Niehues",
+      "Carlos Maciel-Escudero",
+      "Xin Xie",
+      "Luis E. Hueso",
+      "Emilio Artacho",
+      "Javier Aizpurua",
+      "Ion Errea",
+      "Maia G. Vergniory",
+      "Andrey Chuvilin",
+      "Faxian Xiu",
+      "Rainer Hillenbrand"
+    ],
+    "journal": "",
+    "year": 2023,
+    "volume": "22",
+    "issue": "7",
+    "pages": "860-866",
+    "doi": "10.1038/s41563-023-01547-8",
+    "doi_url": "https://doi.org/10.1038/s41563-023-01547-8",
+    "citations_total": 48,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        8,
+        20,
+        19,
+        1
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W4290711235",
+    "openalex_url": "https://openalex.org/W4290711235",
+    "title": "Dual-Comb Digital Holography at Fast Sampling Rate",
+    "authors": [
+      "Lauren Guillemot",
+      "Edoardo Vicentini",
+      "Theodor W. H\u00e4nsch",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2022,
+    "volume": "15",
+    "issue": "",
+    "pages": "SS1A.3-SS1A.3",
+    "doi": "10.1364/cleo_si.2022.ss1a.3",
+    "doi_url": "https://doi.org/10.1364/cleo_si.2022.ss1a.3",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3190352467",
+    "openalex_url": "https://openalex.org/W3190352467",
+    "title": "Dual-comb digital holography with high spectral resolution",
+    "authors": [
+      "Edoardo Vicentini",
+      "Zhenhai Wang",
+      "Kasper Van Gasse",
+      "Theodor W. H\u00e4nsch",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2021,
+    "volume": "",
+    "issue": "",
+    "pages": "SM1G.1-SM1G.1",
+    "doi": "10.1364/cleo_si.2021.sm1g.1",
+    "doi_url": "https://doi.org/10.1364/cleo_si.2021.sm1g.1",
+    "citations_total": 2,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3157190052",
+    "openalex_url": "https://openalex.org/W3157190052",
+    "title": "Dual-comb hyperspectral digital holography",
+    "authors": [
+      "Edoardo Vicentini",
+      "Zhenhai Wang",
+      "Kasper Van Gasse",
+      "Theodor W. H\u00e4nsch",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2021,
+    "volume": "15",
+    "issue": "12",
+    "pages": "890-894",
+    "doi": "10.1038/s41566-021-00892-x",
+    "doi_url": "https://doi.org/10.1038/s41566-021-00892-x",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3217098938",
+    "openalex_url": "https://openalex.org/W3217098938",
+    "title": "Dual-comb hyperspectral digital holography",
+    "authors": [
+      "Edoardo Vicentini",
+      "Zhenhai Wang",
+      "Kasper Van Gasse",
+      "Theodor W. H\u00e4nsch",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2021,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "doi_url": "",
+    "citations_total": 99,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        21,
+        23,
+        29,
+        24,
+        1
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3193363003",
+    "openalex_url": "https://openalex.org/W3193363003",
+    "title": "Dual-Comb Spectroscopy with Frequency Modulation",
+    "authors": [
+      "Zhenhai Wang",
+      "Chao Xing",
+      "Jeong Hyun Huh",
+      "Edoardo Vicentini",
+      "Theodor W. H\u00e4nsch",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2021,
+    "volume": "5",
+    "issue": "",
+    "pages": "SM3A.5-SM3A.5",
+    "doi": "10.1364/cleo_si.2021.sm3a.5",
+    "doi_url": "https://doi.org/10.1364/cleo_si.2021.sm3a.5",
+    "citations_total": 2,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3164377791",
+    "openalex_url": "https://openalex.org/W3164377791",
+    "title": "Low-noise Yb:CALGO optical frequency comb",
+    "authors": [
+      "Lisa Marta Molteni",
+      "Francesco Canella",
+      "Federico Pirzio",
+      "M. Betz",
+      "Edoardo Vicentini",
+      "Nicola Coluccelli",
+      "Giuliano Piccinno",
+      "A. Agnesi",
+      "P. Laporta",
+      "G. Galzerano"
+    ],
+    "journal": "",
+    "year": 2021,
+    "volume": "29",
+    "issue": "13",
+    "pages": "19495-19495",
+    "doi": "10.1364/oe.428603",
+    "doi_url": "https://doi.org/10.1364/oe.428603",
+    "citations_total": 5,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        2,
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W4200612483",
+    "openalex_url": "https://openalex.org/W4200612483",
+    "title": "Single-Frequency Dy:ZBLAN Fiber Laser Tunable in the Wavelength Range From 2.925 to 3.250 $\\mu$m",
+    "authors": [
+      "Pinghua Tang",
+      "Yuchen Wang",
+      "Edoardo Vicentini",
+      "Francesco Canella",
+      "Lisa Marta Molteni",
+      "Nicola Coluccelli",
+      "P. Laporta",
+      "G. Galzerano"
+    ],
+    "journal": "",
+    "year": 2021,
+    "volume": "40",
+    "issue": "8",
+    "pages": "2489-2493",
+    "doi": "10.1109/jlt.2021.3138278",
+    "doi_url": "https://doi.org/10.1109/jlt.2021.3138278",
+    "citations_total": 18,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        3,
+        3,
+        8,
+        4,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W4205305862",
+    "openalex_url": "https://openalex.org/W4205305862",
+    "title": "Synthesis and complete characterization of a low-noise Yb:CALGO Optical Frequency Comb",
+    "authors": [
+      "Francesco Canella",
+      "Lisa Marta Molteni",
+      "Federico Pirzio",
+      "M. Betz",
+      "Edoardo Vicentini",
+      "Nicola Coluccelli",
+      "Giuliano Piccinno",
+      "Antonioangelo Agnesi",
+      "P. Laporta",
+      "G. Galzerano"
+    ],
+    "journal": "",
+    "year": 2021,
+    "volume": "2",
+    "issue": "",
+    "pages": "ATu3A.7-ATu3A.7",
+    "doi": "10.1364/assl.2021.atu3a.7",
+    "doi_url": "https://doi.org/10.1364/assl.2021.atu3a.7",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3162952254",
+    "openalex_url": "https://openalex.org/W3162952254",
+    "title": "Time-resolved dual-comb spectroscopy with a single electro-optic modulator",
+    "authors": [
+      "Jeong Hyun Huh",
+      "Zaijun Chen",
+      "Edoardo Vicentini",
+      "Theodor W. H\u00e4nsch",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2021,
+    "volume": "46",
+    "issue": "16",
+    "pages": "3957-3957",
+    "doi": "10.1364/ol.431451",
+    "doi_url": "https://doi.org/10.1364/ol.431451",
+    "citations_total": 22,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        4,
+        6,
+        5,
+        7,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3012175314",
+    "openalex_url": "https://openalex.org/W3012175314",
+    "title": "Absolute frequency metrology of the CHF3 8.6-\u00b5m ro-vibrational spectrum at <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" altimg=\"si3.svg\"><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>\u2212</mml:mo><mml:mn>11</mml:mn></mml:mrow></mml:msup></mml:math> level",
+    "authors": [
+      "Edoardo Vicentini",
+      "P. Maddaloni",
+      "Roberto Aiello",
+      "Alessio Gambetta",
+      "Nicola Coluccelli",
+      "Lisa Marta Molteni",
+      "A. Castrillo",
+      "L. Gianfrani",
+      "Paolo De Natale",
+      "P. Laporta",
+      "G. Galzerano"
+    ],
+    "journal": "",
+    "year": 2020,
+    "volume": "248",
+    "issue": "",
+    "pages": "106963-106963",
+    "doi": "10.1016/j.jqsrt.2020.106963",
+    "doi_url": "https://doi.org/10.1016/j.jqsrt.2020.106963",
+    "citations_total": 1,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3047278637",
+    "openalex_url": "https://openalex.org/W3047278637",
+    "title": "Absolute frequency stabilization of a QCL at 8.6\u2009\u2009\u00b5m by modulation transfer spectroscopy",
+    "authors": [
+      "Edoardo Vicentini",
+      "Alessio Gambetta",
+      "Nicola Coluccelli",
+      "Valentina Di Sarno",
+      "P. Maddaloni",
+      "Paolo De Natale",
+      "A. Castrillo",
+      "L. Gianfrani",
+      "P. Laporta",
+      "G. Galzerano"
+    ],
+    "journal": "",
+    "year": 2020,
+    "volume": "45",
+    "issue": "17",
+    "pages": "4948-4948",
+    "doi": "10.1364/ol.401265",
+    "doi_url": "https://doi.org/10.1364/ol.401265",
+    "citations_total": 8,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        4,
+        1,
+        1,
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3034506494",
+    "openalex_url": "https://openalex.org/W3034506494",
+    "title": "Accurate Measurement of Optical Resonator Finesse",
+    "authors": [
+      "G. Galzerano",
+      "Edoardo Suerra",
+      "Dario Giannotti",
+      "Francesco Canella",
+      "Edoardo Vicentini",
+      "S. Cialdi"
+    ],
+    "journal": "",
+    "year": 2020,
+    "volume": "69",
+    "issue": "11",
+    "pages": "9119-9123",
+    "doi": "10.1109/tim.2020.3001369",
+    "doi_url": "https://doi.org/10.1109/tim.2020.3001369",
+    "citations_total": 7,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        1,
+        2,
+        1,
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3037442291",
+    "openalex_url": "https://openalex.org/W3037442291",
+    "title": "An on-chip III-V-semiconductor-on-silicon laser frequency comb for gas-phase molecular spectroscopy in real-time",
+    "authors": [
+      "Kasper Van Gasse",
+      "Zaijun Chen",
+      "Edoardo Vicentini",
+      "Jeonghyun Huh",
+      "Stijn Poelman",
+      "Zhechao Wang",
+      "G\u00fcnther Roelkens",
+      "Theodor W. H\u00e4nsch",
+      "Bart Kuyken",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2020,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.48550/arxiv.2006.15113",
+    "doi_url": "https://doi.org/10.48550/arxiv.2006.15113",
+    "citations_total": 10,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        3,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W4297826911",
+    "openalex_url": "https://openalex.org/W4297826911",
+    "title": "An on-chip III-V-semiconductor-on-silicon laser frequency comb for\\n gas-phase molecular spectroscopy in real-time",
+    "authors": [
+      "Kasper Van Gasse",
+      "Zaijun Chen",
+      "Edoardo Vicentini",
+      "Jeonghyun Huh",
+      "Stijn Poelman",
+      "Zhechao Wang",
+      "G\u00fcnther Roelkens",
+      "Theodor W. H\u00e4nsch",
+      "Bart Kuyken",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2020,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "doi_url": "",
+    "citations_total": 11,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        5,
+        2,
+        2,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3006377442",
+    "openalex_url": "https://openalex.org/W3006377442",
+    "title": "Coherent mid-infrared supercontinuum generation in tapered suspended-core As<sub>39</sub>Se<sub>61</sub> fibers pumped by a few-optical-cycle Cr:ZnSe laser",
+    "authors": [
+      "Stanislav O. Leonov",
+      "Yuchen Wang",
+      "V.S. Shiryaev",
+      "\u0413. \u0415. \u0421\u043d\u043e\u043f\u0430\u0442\u0438\u043d",
+      "\u0411.\u0421. \u0421\u0442\u0435\u043f\u0430\u043d\u043e\u0432",
+      "\u0412. \u0413. \u041f\u043b\u043e\u0442\u043d\u0438\u0447\u0435\u043d\u043a\u043e",
+      "Edoardo Vicentini",
+      "Alessio Gambetta",
+      "Nicola Coluccelli",
+      "C. Svelto",
+      "P. Laporta",
+      "G. Galzerano"
+    ],
+    "journal": "",
+    "year": 2020,
+    "volume": "45",
+    "issue": "6",
+    "pages": "1346-1346",
+    "doi": "10.1364/ol.386429",
+    "doi_url": "https://doi.org/10.1364/ol.386429",
+    "citations_total": 28,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        7,
+        4,
+        5,
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3085902136",
+    "openalex_url": "https://openalex.org/W3085902136",
+    "title": "Direct-frequency-comb spectroscopy by a scanning Fabry-P\u00e9rot microcavity resonator",
+    "authors": [
+      "Edoardo Vicentini",
+      "Alessio Gambetta",
+      "Nicola Coluccelli",
+      "Yuchen Wang",
+      "P. Laporta",
+      "G. Galzerano"
+    ],
+    "journal": "",
+    "year": 2020,
+    "volume": "102",
+    "issue": "3",
+    "pages": "",
+    "doi": "10.1103/physreva.102.033510",
+    "doi_url": "https://doi.org/10.1103/physreva.102.033510",
+    "citations_total": 3,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3110907660",
+    "openalex_url": "https://openalex.org/W3110907660",
+    "title": "Dual-Comb Spectroscopy based on Single Electro-Optic Modulation",
+    "authors": [
+      "Jeong Hyun Huh",
+      "Zaijun Chen",
+      "Edoardo Vicentini",
+      "Theodor W. H\u00e4nsch",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2020,
+    "volume": "",
+    "issue": "",
+    "pages": "LM5F.3-LM5F.3",
+    "doi": "10.1364/ls.2020.lm5f.3",
+    "doi_url": "https://doi.org/10.1364/ls.2020.lm5f.3",
+    "citations_total": 3,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3087937261",
+    "openalex_url": "https://openalex.org/W3087937261",
+    "title": "Fiber laser system for standoff coherent Raman spectroscopy",
+    "authors": [
+      "Edoardo Vicentini",
+      "Alessio Gambetta",
+      "G. Galzerano",
+      "P. Laporta",
+      "Kelly Curtis",
+      "Kenneth J. McEwan",
+      "Christopher R. Howle",
+      "Nicola Coluccelli"
+    ],
+    "journal": "",
+    "year": 2020,
+    "volume": "45",
+    "issue": "21",
+    "pages": "5925-5925",
+    "doi": "10.1364/ol.404832",
+    "doi_url": "https://doi.org/10.1364/ol.404832",
+    "citations_total": 7,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        4,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3086303149",
+    "openalex_url": "https://openalex.org/W3086303149",
+    "title": "High-resolution dual-comb gas-phase spectroscopy with a mode-locked laser on a photonic chip",
+    "authors": [
+      "Z. Chen",
+      "Kasper Van Gasse",
+      "Edoardo Vicentini",
+      "Jeong Hyun Huh",
+      "Stijn Poelman",
+      "Zheng Wang",
+      "G\u00fcnther Roelkens",
+      "Theodor W. H\u00e4nsch",
+      "Bart Kuyken",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2020,
+    "volume": "13",
+    "issue": "",
+    "pages": "JTh4A.8-JTh4A.8",
+    "doi": "10.1364/cleo_at.2020.jth4a.8",
+    "doi_url": "https://doi.org/10.1364/cleo_at.2020.jth4a.8",
+    "citations_total": 2,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3114178676",
+    "openalex_url": "https://openalex.org/W3114178676",
+    "title": "High-Spectral-Resolution Imaging Spectroscopy with a Dual-Comb Interferometer",
+    "authors": [
+      "Edoardo Vicentini",
+      "Zaijun Chen",
+      "Jeong Hyun Huh",
+      "G. Galzerano",
+      "Theodor W. H\u00e4nsch",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2020,
+    "volume": "",
+    "issue": "",
+    "pages": "LTu2F.3-LTu2F.3",
+    "doi": "10.1364/ls.2020.ltu2f.3",
+    "doi_url": "https://doi.org/10.1364/ls.2020.ltu2f.3",
+    "citations_total": 6,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3003051589",
+    "openalex_url": "https://openalex.org/W3003051589",
+    "title": "Nonlinear pulse compression to 22 fs at 15.6 \u00b5J by an all-solid-state multipass approach",
+    "authors": [
+      "Edoardo Vicentini",
+      "Yuchen Wang",
+      "Davide Gatti",
+      "Alessio Gambetta",
+      "P. Laporta",
+      "G. Galzerano",
+      "Kelly Curtis",
+      "Kenneth J. McEwan",
+      "Christopher R. Howle",
+      "Nicola Coluccelli"
+    ],
+    "journal": "",
+    "year": 2020,
+    "volume": "28",
+    "issue": "4",
+    "pages": "4541-4541",
+    "doi": "10.1364/oe.385583",
+    "doi_url": "https://doi.org/10.1364/oe.385583",
+    "citations_total": 33,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        11,
+        1,
+        1,
+        9,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3107329645",
+    "openalex_url": "https://openalex.org/W3107329645",
+    "title": "Precise Mid-Infrared Dual-Comb Spectroscopy of Ethylene",
+    "authors": [
+      "Zhenhai Wang",
+      "Zaijun Chen",
+      "Chao Xing",
+      "Edoardo Vicentini",
+      "Theodor W. H\u00e4nsch",
+      "N. Picqu\u00e9"
+    ],
+    "journal": "",
+    "year": 2020,
+    "volume": "",
+    "issue": "",
+    "pages": "FW7B.3-FW7B.3",
+    "doi": "10.1364/fio.2020.fw7b.3",
+    "doi_url": "https://doi.org/10.1364/fio.2020.fw7b.3",
+    "citations_total": 1,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W2946198806",
+    "openalex_url": "https://openalex.org/W2946198806",
+    "title": "Fiber-lasers for coherent Raman detection of toxic chemical hazards",
+    "authors": [
+      "Nicola Coluccelli",
+      "Alessio Gambetta",
+      "Edoardo Vicentini",
+      "P. Laporta",
+      "Kenneth J. McEwan",
+      "Christopher R. Howle"
+    ],
+    "journal": "",
+    "year": 2019,
+    "volume": "90",
+    "issue": "",
+    "pages": "41-41",
+    "doi": "10.1117/12.2518847",
+    "doi_url": "https://doi.org/10.1117/12.2518847",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W2981282731",
+    "openalex_url": "https://openalex.org/W2981282731",
+    "title": "Octave-Spanning High-Repetition-Rate Mid-IR Supercontinuum for Frequency Comb Synthesis",
+    "authors": [
+      "Yuchen Wang",
+      "Nicola Coluccelli",
+      "C. Svelto",
+      "P. Laporta",
+      "G. Galzerano",
+      "Stanislav O. Leonov",
+      "V.S. Shiryaev",
+      "\u0413. \u0415. \u0421\u043d\u043e\u043f\u0430\u0442\u0438\u043d",
+      "\u0411.\u0421. \u0421\u0442\u0435\u043f\u0430\u043d\u043e\u0432",
+      "\u0412. \u0413. \u041f\u043b\u043e\u0442\u043d\u0438\u0447\u0435\u043d\u043a\u043e",
+      "Valeriy E. Karasik",
+      "Edoardo Vicentini",
+      "Alessio Gambetta"
+    ],
+    "journal": "",
+    "year": 2019,
+    "volume": "",
+    "issue": "",
+    "pages": "1-1",
+    "doi": "10.1109/cleoe-eqec.2019.8871782",
+    "doi_url": "https://doi.org/10.1109/cleoe-eqec.2019.8871782",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3042181656",
+    "openalex_url": "https://openalex.org/W3042181656",
+    "title": "Octave-Spanning High-Repetition-Rate Mid-IR Supercontinuum for Frequency Comb Synthesis",
+    "authors": [
+      "Yuchen Wang",
+      "O Leonov Stanislav.",
+      "S Shiryaev Vladimir",
+      "E Snopatin Gennady",
+      "Shivachev Boris",
+      "G Plotnichenko Victor",
+      "E Karasik Valeriy",
+      "Edoardo Vicentini",
+      "Alessio Gambetta",
+      "Nicola Coluccelli",
+      "C. Svelto",
+      "Laporta Paolo",
+      "Galzerano Gianluca"
+    ],
+    "journal": "",
+    "year": 2019,
+    "volume": "2019",
+    "issue": "",
+    "pages": "1",
+    "doi": "",
+    "doi_url": "",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W2855479249",
+    "openalex_url": "https://openalex.org/W2855479249",
+    "title": "Broadband Fourier-transform coherent Raman spectroscopy with an ytterbium fiber laser",
+    "authors": [
+      "Nicola Coluccelli",
+      "Edoardo Vicentini",
+      "Alessio Gambetta",
+      "Christopher R. Howle",
+      "Kenneth J. McEwan",
+      "P. Laporta",
+      "G. Galzerano"
+    ],
+    "journal": "",
+    "year": 2018,
+    "volume": "26",
+    "issue": "15",
+    "pages": "18855-18855",
+    "doi": "10.1364/oe.26.018855",
+    "doi_url": "https://doi.org/10.1364/oe.26.018855",
+    "citations_total": 16,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        5,
+        3,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W2901121327",
+    "openalex_url": "https://openalex.org/W2901121327",
+    "title": "HIGH-RESOLUTION AND ULTRA-BROADBAND DIRECT-COMB ABSOLUTE-SPECTROSCOPY BY MEANS OF THE SCANNING MICRO-CAVITY RESONATOR (SMART) TECHNIQUE",
+    "authors": [
+      "Alessio Gambetta",
+      "G. Galzerano",
+      "P. Laporta",
+      "Nicola Coluccelli",
+      "Yuchen Wang",
+      "Edoardo Vicentini"
+    ],
+    "journal": "",
+    "year": 2018,
+    "volume": "",
+    "issue": "",
+    "pages": "1-1",
+    "doi": "10.15278/isms.2018.wa08",
+    "doi_url": "https://doi.org/10.15278/isms.2018.wa08",
+    "citations_total": 1,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W2809568832",
+    "openalex_url": "https://openalex.org/W2809568832",
+    "title": "Rovibrational fine structure and transition dipole moment of CF3H by frequency-comb-assisted saturated spectroscopy at 8.6\u00a0\u00b5m",
+    "authors": [
+      "Edoardo Vicentini",
+      "Alessio Gambetta",
+      "Nicola Coluccelli",
+      "Eugenio Fasci",
+      "A. Castrillo",
+      "L. Gianfrani",
+      "Valentina Di Sarno",
+      "P. Maddaloni",
+      "Adina Ceausu\u2013Velcescu",
+      "Paolo De Natale",
+      "Yuchen Wang",
+      "Toney Teddy Fernandez",
+      "P. Laporta",
+      "G. Galzerano"
+    ],
+    "journal": "",
+    "year": 2018,
+    "volume": "217",
+    "issue": "",
+    "pages": "373-379",
+    "doi": "10.1016/j.jqsrt.2018.06.013",
+    "doi_url": "https://doi.org/10.1016/j.jqsrt.2018.06.013",
+    "citations_total": 3,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W2800847619",
+    "openalex_url": "https://openalex.org/W2800847619",
+    "title": "Versatile mid-infrared frequency-comb referenced sub-Doppler spectrometer",
+    "authors": [
+      "Alessio Gambetta",
+      "Edoardo Vicentini",
+      "Nicola Coluccelli",
+      "Yuchen Wang",
+      "Toney Teddy Fernandez",
+      "P. Maddaloni",
+      "Paolo De Natale",
+      "A. Castrillo",
+      "L. Gianfrani",
+      "P. Laporta",
+      "G. Galzerano"
+    ],
+    "journal": "",
+    "year": 2018,
+    "volume": "3",
+    "issue": "4",
+    "pages": "",
+    "doi": "10.1063/1.5025135",
+    "doi_url": "https://doi.org/10.1063/1.5025135",
+    "citations_total": 9,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        2,
+        1,
+        2,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W2611277652",
+    "openalex_url": "https://openalex.org/W2611277652",
+    "title": "Absolute frequency measurements of CHF_3 Doppler-free ro-vibrational transitions at 86\u2009\u2009\u03bcm",
+    "authors": [
+      "Alessio Gambetta",
+      "Edoardo Vicentini",
+      "Yuchen Wang",
+      "Nicola Coluccelli",
+      "Eugenio Fasci",
+      "L. Gianfrani",
+      "A. Castrillo",
+      "Valentina Di Sarno",
+      "Luigi Santamaria Amato",
+      "P. Maddaloni",
+      "Paolo De Natale",
+      "P. Laporta",
+      "G. Galzerano"
+    ],
+    "journal": "",
+    "year": 2017,
+    "volume": "42",
+    "issue": "10",
+    "pages": "1911-1911",
+    "doi": "10.1364/ol.42.001911",
+    "doi_url": "https://doi.org/10.1364/ol.42.001911",
+    "citations_total": 13,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        2,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W2767182919",
+    "openalex_url": "https://openalex.org/W2767182919",
+    "title": "Metrology-grade sub-Doppler spectroscopy of CHF&lt;inf&gt;3&lt;/inf&gt; at 8.6 \u03bcm",
+    "authors": [
+      "Alessio Gambetta",
+      "Edoardo Vicentini",
+      "Yuchen Wang",
+      "Nicola Coluccelli",
+      "Toney Teddy Fernandez",
+      "Eugenio Fasci",
+      "A. Castrillo",
+      "L. Gianfrani",
+      "Luigi Santamaria Amato",
+      "Valentina Di Sarno",
+      "P. Maddaloni",
+      "P. Laporta",
+      "G. Galzerano"
+    ],
+    "journal": "",
+    "year": 2017,
+    "volume": "",
+    "issue": "",
+    "pages": "1-1",
+    "doi": "10.1109/cleoe-eqec.2017.8087474",
+    "doi_url": "https://doi.org/10.1109/cleoe-eqec.2017.8087474",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "openalex_id": "https://openalex.org/W3119737890",
+    "openalex_url": "https://openalex.org/W3119737890",
+    "title": "Sub-Doppler precision laser spectroscopy of trifluoromethane at 8.6 micrometer",
+    "authors": [
+      "Edoardo Vicentini"
+    ],
+    "journal": "",
+    "year": 2017,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "doi_url": "",
+    "citations_total": 0,
+    "citations_last5": {
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+]
