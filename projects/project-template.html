@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Project Title | Edoardo Vicentini</title>
+  <title>{{TITLE}} | Edoardo Vicentini</title>
   <link rel="stylesheet" href="../assets/css/styles.css" />
   <link rel="stylesheet" href="../assets/css/print.css" />
 </head>
@@ -16,7 +16,7 @@
         <a href="../index.html">Home</a>
         <a href="../research.html">Research</a>
         <a href="../publications.html">Publications</a>
-        <a href="../projects.html">Projects</a>
+        <a href="../projects.html" class="{{NAV_ACTIVE_PROJECTS}}">Projects</a>
         <a href="../funding.html">Funding & Leadership</a>
         <a href="../teaching.html">Teaching</a>
         <a href="../talks.html">Talks</a>
@@ -32,63 +32,54 @@
   </header>
 
   <main id="main" class="container">
-    <section class="section">
+    <section class="section project-hero">
       <a class="btn ghost" href="../projects.html"><- Back to projects</a>
-      <h1>Project title</h1>
-      <p class="tagline">Short one-sentence summary of the project.</p>
+      <h1>{{TITLE}}</h1>
+      <div class="meta">{{YEAR}}</div>
+      <p class="tagline">{{SUMMARY}}</p>
     </section>
 
-    <section class="section">
+    <section class="section project-section">
       <div class="grid grid-2">
         <div class="card">
-          <h2>Outcome</h2>
-          <p>Describe the key scientific or technical outcome.</p>
+          <h2>Why it matters</h2>
+          <p>{{WHY_IT_MATTERS}}</p>
         </div>
         <div class="card">
-          <h2>Why it matters</h2>
-          <p>Describe the impact on nano-optics, instrumentation, or community.</p>
+          <h2>My role</h2>
+          <p>{{ROLE}}</p>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section project-section">
       <div class="grid grid-2">
         <div class="card">
-          <h2>What was built</h2>
-          <ul>
-            <li>Instrument component or workflow</li>
-            <li>Analysis pipeline or calibration chain</li>
-            <li>Experimental dataset and reporting</li>
-          </ul>
+          <h2>Methods</h2>
+          {{METHODS_LIST}}
+          <div class="tag-list">{{METHODS_PILLS}}</div>
         </div>
-        <figure class="hero-figure">
-          <img src="../assets/img/nano-figure.svg" alt="Project figure placeholder" />
-          <figcaption>Key figure placeholder with explanatory caption.</figcaption>
+        <figure class="figure-placeholder">
+          <div class="figure-box">Key figure placeholder</div>
+          <figcaption>Replace with a project-specific figure and caption.</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section project-section">
       <div class="grid grid-2">
-        <div class="card">
-          <h2>Methods</h2>
-          <p>List the experimental methods, analysis approaches, or modeling techniques.</p>
-        </div>
         <div class="card">
           <h2>Outputs</h2>
           <ul>
-            <li>Publication</li>
-            <li>Conference presentation</li>
-            <li>Dataset or software release</li>
+            <li>Papers (to be added)</li>
+            <li>Code (to be added)</li>
+            <li>Data (to be added)</li>
           </ul>
         </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="card">
-        <h2>Timeline</h2>
-        <p>Start date - end date, key milestones, and next steps.</p>
+        <div class="card">
+          <h2>Timeline</h2>
+          <p>{{TIMELINE}}</p>
+        </div>
       </div>
     </section>
   </main>
@@ -97,7 +88,7 @@
     <div class="container footer-grid">
       <div>
         <strong>Edoardo Vicentini</strong>
-        <p class="footer-note">Postdoctoral Researcher  -  CIC nanoGUNE, Nanooptics Group</p>
+        <p class="footer-note">Postdoctoral Researcher - CIC nanoGUNE, Nanooptics Group</p>
         <p class="footer-note">San Sebastian, Spain</p>
       </div>
       <div>
@@ -107,7 +98,7 @@
       </div>
       <div>
         <strong>Quick links</strong>
-        <p class="footer-note"><a href="../projects.html">Projects</a>  -  <a href="../resources.html">Resources</a>  -  <a href="../cv.html">CV</a></p>
+        <p class="footer-note"><a href="../projects.html">Projects</a> - <a href="../resources.html">Resources</a> - <a href="../cv.html">CV</a></p>
       </div>
     </div>
   </footer>
