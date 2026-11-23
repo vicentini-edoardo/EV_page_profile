@@ -200,7 +200,7 @@
     "pages": "",
     "doi": "10.5281/zenodo.23809563",
     "doi_url": "https://doi.org/10.5281/zenodo.23809563",
-    "citations_total": 0,
+    "citations_total": 1,
     "citations_last5": {
       "years": [
         2022,
@@ -214,7 +214,7 @@
         0,
         0,
         0,
-        0
+        1
       ]
     },
     "citations_by_year": {
@@ -240,7 +240,7 @@
         0,
         0,
         0,
-        0
+        1
       ]
     },
     "selected": false
@@ -319,7 +319,7 @@
     "pages": "",
     "doi": "10.5281/zenodo.23808593",
     "doi_url": "https://doi.org/10.5281/zenodo.23808593",
-    "citations_total": 0,
+    "citations_total": 1,
     "citations_last5": {
       "years": [
         2022,
@@ -333,7 +333,7 @@
         0,
         0,
         0,
-        0
+        1
       ]
     },
     "citations_by_year": {
@@ -359,7 +359,7 @@
         0,
         0,
         0,
-        0
+        1
       ]
     },
     "selected": false
@@ -580,7 +580,7 @@
     "pages": "216-222",
     "doi": "10.1038/s41563-025-02412-6",
     "doi_url": "https://doi.org/10.1038/s41563-025-02412-6",
-    "citations_total": 10,
+    "citations_total": 14,
     "citations_last5": {
       "years": [
         2022,
@@ -594,7 +594,7 @@
         0,
         0,
         0,
-        10
+        14
       ]
     },
     "citations_by_year": {
@@ -620,7 +620,7 @@
         0,
         0,
         0,
-        10
+        14
       ]
     },
     "selected": true
@@ -649,7 +649,7 @@
     "pages": "",
     "doi": "10.5281/zenodo.17599547",
     "doi_url": "https://doi.org/10.5281/zenodo.17599547",
-    "citations_total": 0,
+    "citations_total": 2,
     "citations_last5": {
       "years": [
         2022,
@@ -663,7 +663,7 @@
         0,
         0,
         0,
-        0
+        2
       ]
     },
     "citations_by_year": {
@@ -689,7 +689,7 @@
         0,
         0,
         0,
-        0
+        2
       ]
     },
     "selected": false
@@ -858,7 +858,7 @@
     "pages": "860-866",
     "doi": "10.1038/s41563-023-01547-8",
     "doi_url": "https://doi.org/10.1038/s41563-023-01547-8",
-    "citations_total": 60,
+    "citations_total": 62,
     "citations_last5": {
       "years": [
         2022,
@@ -872,7 +872,7 @@
         7,
         19,
         21,
-        13
+        15
       ]
     },
     "citations_by_year": {
@@ -898,7 +898,7 @@
         7,
         19,
         21,
-        13
+        15
       ]
     },
     "selected": false
@@ -999,8 +999,8 @@
         0,
         1,
         4,
-        5,
-        6
+        4,
+        7
       ]
     },
     "citations_by_year": {
@@ -1025,8 +1025,8 @@
         0,
         1,
         4,
-        5,
-        6
+        4,
+        7
       ]
     },
     "selected": false
@@ -1108,7 +1108,7 @@
     ],
     "journal": "Conference on Lasers and Electro-Optics",
     "year": 2022,
-    "volume": "15",
+    "volume": "",
     "issue": "",
     "pages": "SS1A.3-SS1A.3",
     "doi": "10.1364/cleo_si.2022.ss1a.3",
@@ -1235,7 +1235,7 @@
     ],
     "journal": "Conference on Lasers and Electro-Optics",
     "year": 2021,
-    "volume": "5",
+    "volume": "",
     "issue": "",
     "pages": "SM3A.5-SM3A.5",
     "doi": "10.1364/cleo_si.2021.sm3a.5",
@@ -1306,7 +1306,7 @@
     "pages": "2489-2493",
     "doi": "10.1109/jlt.2021.3138278",
     "doi_url": "https://doi.org/10.1109/jlt.2021.3138278",
-    "citations_total": 24,
+    "citations_total": 27,
     "citations_last5": {
       "years": [
         2022,
@@ -1316,10 +1316,10 @@
         2026
       ],
       "counts": [
+        6,
         3,
-        3,
-        8,
-        5,
+        7,
+        6,
         5
       ]
     },
@@ -1342,10 +1342,10 @@
         0,
         0,
         0,
+        6,
         3,
-        3,
-        8,
-        5,
+        7,
+        6,
         5
       ]
     },
@@ -1369,7 +1369,7 @@
     "pages": "890-894",
     "doi": "10.1038/s41566-021-00892-x",
     "doi_url": "https://doi.org/10.1038/s41566-021-00892-x",
-    "citations_total": 111,
+    "citations_total": 124,
     "citations_last5": {
       "years": [
         2022,
@@ -1379,11 +1379,11 @@
         2026
       ],
       "counts": [
-        21,
-        21,
-        29,
-        24,
-        15
+        22,
+        22,
+        28,
+        31,
+        20
       ]
     },
     "citations_by_year": {
@@ -1405,11 +1405,11 @@
         0,
         0,
         1,
-        21,
-        21,
-        29,
-        24,
-        15
+        22,
+        22,
+        28,
+        31,
+        20
       ]
     },
     "selected": true
@@ -1432,7 +1432,7 @@
     ],
     "journal": "Optica Laser Congress (ASSL, LAC, LS&C)",
     "year": 2021,
-    "volume": "2",
+    "volume": "",
     "issue": "",
     "pages": "ATu3A.7-ATu3A.7",
     "doi": "10.1364/assl.2021.atu3a.7",
@@ -1505,7 +1505,7 @@
     "pages": "19495-19495",
     "doi": "10.1364/oe.428603",
     "doi_url": "https://doi.org/10.1364/oe.428603",
-    "citations_total": 6,
+    "citations_total": 7,
     "citations_last5": {
       "years": [
         2022,
@@ -1519,7 +1519,7 @@
         2,
         0,
         2,
-        1
+        2
       ]
     },
     "citations_by_year": {
@@ -1545,7 +1545,7 @@
         2,
         0,
         2,
-        1
+        2
       ]
     },
     "selected": false
@@ -1636,7 +1636,7 @@
     "pages": "",
     "doi": "10.48550/arxiv.2006.15113",
     "doi_url": "https://doi.org/10.48550/arxiv.2006.15113",
-    "citations_total": 24,
+    "citations_total": 25,
     "citations_last5": {
       "years": [
         2022,
@@ -1670,8 +1670,8 @@
         0,
         0,
         0,
-        2,
-        6,
+        1,
+        8,
         9,
         2,
         2,
@@ -1699,12 +1699,12 @@
     ],
     "journal": "Conference on Lasers and Electro-Optics",
     "year": 2020,
-    "volume": "13",
+    "volume": "",
     "issue": "",
     "pages": "JTh4A.8-JTh4A.8",
     "doi": "10.1364/cleo_at.2020.jth4a.8",
     "doi_url": "https://doi.org/10.1364/cleo_at.2020.jth4a.8",
-    "citations_total": 2,
+    "citations_total": 3,
     "citations_last5": {
       "years": [
         2022,
@@ -1718,7 +1718,7 @@
         0,
         0,
         0,
-        0
+        1
       ]
     },
     "citations_by_year": {
@@ -1744,7 +1744,7 @@
         0,
         0,
         0,
-        0
+        1
       ]
     },
     "selected": false
@@ -1831,7 +1831,7 @@
     "pages": "LTu2F.3-LTu2F.3",
     "doi": "10.1364/ls.2020.ltu2f.3",
     "doi_url": "https://doi.org/10.1364/ls.2020.ltu2f.3",
-    "citations_total": 6,
+    "citations_total": 8,
     "citations_last5": {
       "years": [
         2022,
@@ -1841,7 +1841,7 @@
         2026
       ],
       "counts": [
-        2,
+        4,
         0,
         0,
         0,
@@ -1867,7 +1867,7 @@
         0,
         0,
         3,
-        2,
+        4,
         0,
         0,
         0,
@@ -1959,7 +1959,7 @@
     "pages": "9119-9123",
     "doi": "10.1109/tim.2020.3001369",
     "doi_url": "https://doi.org/10.1109/tim.2020.3001369",
-    "citations_total": 9,
+    "citations_total": 10,
     "citations_last5": {
       "years": [
         2022,
@@ -1970,7 +1970,7 @@
       ],
       "counts": [
         1,
-        2,
+        3,
         1,
         2,
         2
@@ -1996,7 +1996,7 @@
         0,
         1,
         1,
-        2,
+        3,
         1,
         2,
         2
@@ -2096,7 +2096,7 @@
     "pages": "4541-4541",
     "doi": "10.1364/oe.385583",
     "doi_url": "https://doi.org/10.1364/oe.385583",
-    "citations_total": 40,
+    "citations_total": 45,
     "citations_last5": {
       "years": [
         2022,
@@ -2106,11 +2106,11 @@
         2026
       ],
       "counts": [
+        12,
+        3,
+        3,
         11,
-        2,
-        2,
-        9,
-        4
+        5
       ]
     },
     "citations_by_year": {
@@ -2131,12 +2131,12 @@
         0,
         0,
         2,
-        10,
-        11,
-        2,
-        2,
         9,
-        4
+        12,
+        3,
+        3,
+        11,
+        5
       ]
     },
     "selected": false
@@ -2234,7 +2234,7 @@
     "pages": "1346-1346",
     "doi": "10.1364/ol.386429",
     "doi_url": "https://doi.org/10.1364/ol.386429",
-    "citations_total": 28,
+    "citations_total": 32,
     "citations_last5": {
       "years": [
         2022,
@@ -2244,11 +2244,11 @@
         2026
       ],
       "counts": [
-        7,
+        9,
         4,
         5,
         2,
-        0
+        2
       ]
     },
     "citations_by_year": {
@@ -2270,11 +2270,11 @@
         0,
         6,
         4,
-        7,
+        9,
         4,
         5,
         2,
-        0
+        2
       ]
     },
     "selected": false
@@ -2361,7 +2361,7 @@
     "year": 2020,
     "volume": "102",
     "issue": "3",
-    "pages": "",
+    "pages": "033510",
     "doi": "10.1103/physreva.102.033510",
     "doi_url": "https://doi.org/10.1103/physreva.102.033510",
     "citations_total": 5,
@@ -2423,7 +2423,7 @@
     ],
     "journal": "Chemical, Biological, Radiological, Nuclear, and Explosives (CBRNE) Sensing",
     "year": 2019,
-    "volume": "90",
+    "volume": "",
     "issue": "",
     "pages": "41-41",
     "doi": "10.1117/12.2518847",
@@ -2565,7 +2565,7 @@
     "year": 2018,
     "volume": "3",
     "issue": "4",
-    "pages": "",
+    "pages": "046103",
     "doi": "10.1063/1.5025135",
     "doi_url": "https://doi.org/10.1063/1.5025135",
     "citations_total": 11,
@@ -2769,7 +2769,7 @@
     "pages": "18855-18855",
     "doi": "10.1364/oe.26.018855",
     "doi_url": "https://doi.org/10.1364/oe.26.018855",
-    "citations_total": 15,
+    "citations_total": 16,
     "citations_last5": {
       "years": [
         2022,
@@ -2779,11 +2779,11 @@
         2026
       ],
       "counts": [
-        5,
-        2,
+        4,
+        3,
         1,
         1,
-        1
+        2
       ]
     },
     "citations_by_year": {
@@ -2801,15 +2801,15 @@
       ],
       "counts": [
         0,
-        1,
         0,
+        1,
         2,
         2,
-        5,
-        2,
+        4,
+        3,
         1,
         1,
-        1
+        2
       ]
     },
     "selected": false
@@ -2970,7 +2970,7 @@
     "pages": "1911-1911",
     "doi": "10.1364/ol.42.001911",
     "doi_url": "https://doi.org/10.1364/ol.42.001911",
-    "citations_total": 15,
+    "citations_total": 16,
     "citations_last5": {
       "years": [
         2022,
@@ -2983,7 +2983,7 @@
         2,
         1,
         1,
-        1,
+        2,
         2
       ]
     },
@@ -3009,7 +3009,7 @@
         2,
         1,
         1,
-        1,
+        2,
         2
       ]
     },
