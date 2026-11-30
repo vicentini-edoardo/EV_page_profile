@@ -10,7 +10,7 @@
       "Rainer Hillenbrand",
       "Alexey Y. Nikitin"
     ],
-    "journal": "arXiv (Cornell University)",
+    "journal": "arXiv",
     "year": 2026,
     "volume": "",
     "issue": "",
@@ -858,7 +858,7 @@
     "pages": "860-866",
     "doi": "10.1038/s41563-023-01547-8",
     "doi_url": "https://doi.org/10.1038/s41563-023-01547-8",
-    "citations_total": 62,
+    "citations_total": 63,
     "citations_last5": {
       "years": [
         2022,
@@ -870,7 +870,7 @@
       "counts": [
         0,
         7,
-        19,
+        20,
         21,
         15
       ]
@@ -896,7 +896,7 @@
         0,
         0,
         7,
-        19,
+        20,
         21,
         15
       ]
@@ -986,7 +986,7 @@
     "pages": "7012-7012",
     "doi": "10.1364/oe.483804",
     "doi_url": "https://doi.org/10.1364/oe.483804",
-    "citations_total": 16,
+    "citations_total": 17,
     "citations_last5": {
       "years": [
         2022,
@@ -998,7 +998,7 @@
       "counts": [
         0,
         1,
-        4,
+        5,
         4,
         7
       ]
@@ -1024,7 +1024,7 @@
         0,
         0,
         1,
-        4,
+        5,
         4,
         7
       ]
@@ -1051,7 +1051,7 @@
     "pages": "22308-22308",
     "doi": "10.1364/oe.492213",
     "doi_url": "https://doi.org/10.1364/oe.492213",
-    "citations_total": 9,
+    "citations_total": 10,
     "citations_last5": {
       "years": [
         2022,
@@ -1062,7 +1062,7 @@
       ],
       "counts": [
         0,
-        0,
+        1,
         3,
         1,
         5
@@ -1088,7 +1088,7 @@
         0,
         0,
         0,
-        0,
+        1,
         3,
         1,
         5
@@ -1629,14 +1629,14 @@
       "Bart Kuyken",
       "N. Picqu\u00e9"
     ],
-    "journal": "arXiv (Cornell University)",
+    "journal": "arXiv",
     "year": 2020,
     "volume": "",
     "issue": "",
     "pages": "",
     "doi": "10.48550/arxiv.2006.15113",
     "doi_url": "https://doi.org/10.48550/arxiv.2006.15113",
-    "citations_total": 25,
+    "citations_total": 24,
     "citations_last5": {
       "years": [
         2022,
@@ -1646,7 +1646,7 @@
         2026
       ],
       "counts": [
-        9,
+        8,
         2,
         2,
         1,
@@ -1672,7 +1672,7 @@
         0,
         1,
         8,
-        9,
+        8,
         2,
         2,
         1,
@@ -1831,7 +1831,7 @@
     "pages": "LTu2F.3-LTu2F.3",
     "doi": "10.1364/ls.2020.ltu2f.3",
     "doi_url": "https://doi.org/10.1364/ls.2020.ltu2f.3",
-    "citations_total": 8,
+    "citations_total": 9,
     "citations_last5": {
       "years": [
         2022,
@@ -1841,7 +1841,7 @@
         2026
       ],
       "counts": [
-        4,
+        5,
         0,
         0,
         0,
@@ -1867,7 +1867,7 @@
         0,
         0,
         3,
-        4,
+        5,
         0,
         0,
         0,
@@ -2096,7 +2096,7 @@
     "pages": "4541-4541",
     "doi": "10.1364/oe.385583",
     "doi_url": "https://doi.org/10.1364/oe.385583",
-    "citations_total": 45,
+    "citations_total": 48,
     "citations_last5": {
       "years": [
         2022,
@@ -2106,11 +2106,11 @@
         2026
       ],
       "counts": [
-        12,
+        13,
         3,
         3,
         11,
-        5
+        6
       ]
     },
     "citations_by_year": {
@@ -2131,12 +2131,12 @@
         0,
         0,
         2,
-        9,
-        12,
+        10,
+        13,
         3,
         3,
         11,
-        5
+        6
       ]
     },
     "selected": false
