@@ -580,7 +580,7 @@
     "pages": "216-222",
     "doi": "10.1038/s41563-025-02412-6",
     "doi_url": "https://doi.org/10.1038/s41563-025-02412-6",
-    "citations_total": 16,
+    "citations_total": 18,
     "citations_last5": {
       "years": [
         2022,
@@ -594,7 +594,7 @@
         0,
         0,
         0,
-        16
+        18
       ]
     },
     "citations_by_year": {
@@ -620,7 +620,7 @@
         0,
         0,
         0,
-        16
+        18
       ]
     },
     "selected": true
@@ -843,8 +843,8 @@
       "Alessio Gambetta",
       "Francesco Canella",
       "Nicola Coluccelli",
-      "P. Laporta",
-      "G. Galzerano"
+      "Paolo Laporta",
+      "Gianluca Galzerano"
     ],
     "journal": "Optics Express",
     "year": 2023,
@@ -1227,8 +1227,8 @@
       "Francesco Canella",
       "Lisa Marta Molteni",
       "Nicola Coluccelli",
-      "P. Laporta",
-      "G. Galzerano"
+      "Paolo Laporta",
+      "Gianluca Galzerano"
     ],
     "journal": "Journal of Lightwave Technology",
     "year": 2021,
@@ -1300,7 +1300,7 @@
     "pages": "890-894",
     "doi": "10.1038/s41566-021-00892-x",
     "doi_url": "https://doi.org/10.1038/s41566-021-00892-x",
-    "citations_total": 124,
+    "citations_total": 126,
     "citations_last5": {
       "years": [
         2022,
@@ -1313,8 +1313,8 @@
         22,
         22,
         27,
-        31,
-        21
+        32,
+        22
       ]
     },
     "citations_by_year": {
@@ -1339,8 +1339,8 @@
         22,
         22,
         27,
-        31,
-        21
+        32,
+        22
       ]
     },
     "selected": true
@@ -1358,8 +1358,8 @@
       "Nicola Coluccelli",
       "Giuliano Piccinno",
       "Antonio Agnesi",
-      "P. Laporta",
-      "G. Galzerano"
+      "Paolo Laporta",
+      "Gianluca Galzerano"
     ],
     "journal": "Optica Laser Congress (ASSL, LAC, LS&C)",
     "year": 2021,
@@ -1426,8 +1426,8 @@
       "Nicola Coluccelli",
       "Giuliano Piccinno",
       "Antoniangelo Agnesi",
-      "P. Laporta",
-      "G. Galzerano"
+      "Paolo Laporta",
+      "Gianluca Galzerano"
     ],
     "journal": "Optics Express",
     "year": 2021,
@@ -1751,7 +1751,7 @@
       "Edoardo Vicentini",
       "Zaijun Chen",
       "Jeonghyun Huh",
-      "G. Galzerano",
+      "Gianluca Galzerano",
       "Theodor W. H\u00e4nsch",
       "N. Picqu\u00e9"
     ],
@@ -1876,12 +1876,12 @@
     "openalex_url": "https://openalex.org/W3034506494",
     "title": "Accurate Measurement of Optical Resonator Finesse",
     "authors": [
-      "G. Galzerano",
+      "Gianluca Galzerano",
       "Edoardo Suerra",
       "Dario Giannotti",
       "Francesco Canella",
       "Edoardo Vicentini",
-      "S. Cialdi"
+      "Simone Cialdi"
     ],
     "journal": "IEEE Transactions on Instrumentation and Measurement",
     "year": 2020,
@@ -1941,16 +1941,16 @@
     "title": "Absolute frequency metrology of the CHF3 8.6-\u00b5m ro-vibrational spectrum at 10\u221211 level",
     "authors": [
       "Edoardo Vicentini",
-      "P. Maddaloni",
+      "Pasquale Maddaloni",
       "Roberto Gabriel Aiello",
       "Alessio Gambetta",
       "Nicola Coluccelli",
       "Lisa Marta Molteni",
       "A. Castrillo",
-      "L. Gianfrani",
+      "Livio Gianfrani",
       "Paolo De Natale",
-      "P. Laporta",
-      "G. Galzerano"
+      "Paolo Laporta",
+      "Gianluca Galzerano"
     ],
     "journal": "Journal of Quantitative Spectroscopy and Radiative Transfer",
     "year": 2020,
@@ -2013,8 +2013,8 @@
       "Yuchen Wang",
       "Davide Gatti",
       "Alessio Gambetta",
-      "P. Laporta",
-      "G. Galzerano",
+      "Paolo Laporta",
+      "Gianluca Galzerano",
       "Kelly M. Curtis",
       "Kenneth J. McEwan",
       "Christopher R. Howle",
@@ -2027,7 +2027,7 @@
     "pages": "4541-4549",
     "doi": "10.1364/oe.385583",
     "doi_url": "https://doi.org/10.1364/oe.385583",
-    "citations_total": 50,
+    "citations_total": 52,
     "citations_last5": {
       "years": [
         2022,
@@ -2037,10 +2037,10 @@
         2026
       ],
       "counts": [
-        14,
+        15,
         3,
         3,
-        10,
+        11,
         6
       ]
     },
@@ -2063,10 +2063,10 @@
         0,
         2,
         12,
-        14,
+        15,
         3,
         3,
-        10,
+        11,
         6
       ]
     },
@@ -2081,12 +2081,12 @@
       "Alessio Gambetta",
       "Nicola Coluccelli",
       "Valentina Di Sarno",
-      "P. Maddaloni",
+      "Pasquale Maddaloni",
       "Paolo De Natale",
       "A. Castrillo",
-      "L. Gianfrani",
-      "P. Laporta",
-      "G. Galzerano"
+      "Livio Gianfrani",
+      "Paolo Laporta",
+      "Gianluca Galzerano"
     ],
     "journal": "Optics Letters",
     "year": 2020,
@@ -2155,8 +2155,8 @@
       "Alessio Gambetta",
       "Nicola Coluccelli",
       "C. Svelto",
-      "P. Laporta",
-      "G. Galzerano"
+      "Paolo Laporta",
+      "Gianluca Galzerano"
     ],
     "journal": "Optics Letters",
     "year": 2020,
@@ -2217,8 +2217,8 @@
     "authors": [
       "Edoardo Vicentini",
       "Alessio Gambetta",
-      "G. Galzerano",
-      "P. Laporta",
+      "Gianluca Galzerano",
+      "Paolo Laporta",
       "Kelly M. Curtis",
       "Kenneth J. McEwan",
       "Christopher R. Howle",
@@ -2285,8 +2285,8 @@
       "Alessio Gambetta",
       "Nicola Coluccelli",
       "Yuchen Wang",
-      "P. Laporta",
-      "G. Galzerano"
+      "Paolo Laporta",
+      "Gianluca Galzerano"
     ],
     "journal": "Physical Review A",
     "year": 2020,
@@ -2348,7 +2348,7 @@
       "Nicola Coluccelli",
       "Alessio Gambetta",
       "Edoardo Vicentini",
-      "P. Laporta",
+      "Paolo Laporta",
       "Kenneth J. McEwan",
       "Christopher R. Howle"
     ],
@@ -2412,8 +2412,8 @@
       "Yuchen Wang",
       "Nicola Coluccelli",
       "C. Svelto",
-      "P. Laporta",
-      "G. Galzerano",
+      "Paolo Laporta",
+      "Gianluca Galzerano",
       "Stanislav O. Leonov",
       "V.S. Shiryaev",
       "Gennady E. Snopatin",
@@ -2485,12 +2485,12 @@
       "Nicola Coluccelli",
       "Yuchen Wang",
       "Toney Teddy Fernandez",
-      "P. Maddaloni",
+      "Pasquale Maddaloni",
       "Paolo De Natale",
       "A. Castrillo",
-      "L. Gianfrani",
-      "P. Laporta",
-      "G. Galzerano"
+      "Livio Gianfrani",
+      "Paolo Laporta",
+      "Gianluca Galzerano"
     ],
     "journal": "APL Photonics",
     "year": 2018,
@@ -2550,8 +2550,8 @@
     "title": "HIGH-RESOLUTION AND ULTRA-BROADBAND DIRECT-COMB ABSOLUTE-SPECTROSCOPY BY MEANS OF THE SCANNING MICRO-CAVITY RESONATOR (SMART) TECHNIQUE",
     "authors": [
       "Alessio Gambetta",
-      "G. Galzerano",
-      "P. Laporta",
+      "Gianluca Galzerano",
+      "Paolo Laporta",
       "Nicola Coluccelli",
       "Yuchen Wang",
       "Edoardo Vicentini"
@@ -2618,15 +2618,15 @@
       "Nicola Coluccelli",
       "Eugenio Fasci",
       "A. Castrillo",
-      "L. Gianfrani",
+      "Livio Gianfrani",
       "Valentina Di Sarno",
-      "P. Maddaloni",
+      "Pasquale Maddaloni",
       "Adina Ceausu\u2013Velcescu",
       "Paolo De Natale",
       "Yuchen Wang",
       "Toney Teddy Fernandez",
-      "P. Laporta",
-      "G. Galzerano"
+      "Paolo Laporta",
+      "Gianluca Galzerano"
     ],
     "journal": "Journal of Quantitative Spectroscopy and Radiative Transfer",
     "year": 2018,
@@ -2690,8 +2690,8 @@
       "Alessio Gambetta",
       "Christopher R. Howle",
       "Kenneth J. McEwan",
-      "P. Laporta",
-      "G. Galzerano"
+      "Paolo Laporta",
+      "Gianluca Galzerano"
     ],
     "journal": "Optics Express",
     "year": 2018,
@@ -2816,12 +2816,12 @@
       "Toney Teddy Fernandez",
       "Eugenio Fasci",
       "A. Castrillo",
-      "L. Gianfrani",
+      "Livio Gianfrani",
       "Luigi Santamaria Amato",
       "Valentina Di Sarno",
-      "P. Maddaloni",
-      "P. Laporta",
-      "G. Galzerano"
+      "Pasquale Maddaloni",
+      "Paolo Laporta",
+      "Gianluca Galzerano"
     ],
     "journal": "Conference on Lasers and Electro-Optics Europe & European Quantum Electronics Conference (CLEO/Europe-EQEC)",
     "year": 2017,
@@ -2885,14 +2885,14 @@
       "Yuchen Wang",
       "Nicola Coluccelli",
       "Eugenio Fasci",
-      "L. Gianfrani",
+      "Livio Gianfrani",
       "A. Castrillo",
       "Valentina Di Sarno",
       "Luigi Santamaria Amato",
-      "P. Maddaloni",
+      "Pasquale Maddaloni",
       "Paolo De Natale",
-      "P. Laporta",
-      "G. Galzerano"
+      "Paolo Laporta",
+      "Gianluca Galzerano"
     ],
     "journal": "Optics Letters",
     "year": 2017,
