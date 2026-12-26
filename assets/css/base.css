@@ -3757,6 +3757,12 @@ h1, h2, h3 { text-wrap: balance; }
 #snom-calculator { margin-bottom: var(--space-7); }
 
 /* Homepage additions */
+.home-intro { display: flex; flex-direction: column-reverse; gap: var(--space-5); }
+.home-intro__photo { width: 9rem; height: 9rem; border-radius: 50%; object-fit: cover; }
+@media (min-width: 768px) {
+  .home-intro { flex-direction: row; align-items: center; justify-content: space-between; gap: var(--space-7); }
+  .home-intro__photo { flex: none; width: 15rem; height: 15rem; }
+}
 .home-intro__next { max-width: 60ch; margin: 0 0 var(--space-5); color: var(--muted); }
 #home-page .hero, #research-page-body .hero { padding-inline: max(4vw, calc((100vw - var(--max-width)) / 2)); }
 main a.home-focus-card:not(.btn):not(.badge):not(.pill) { color: var(--text); text-decoration: none; }
