@@ -40,7 +40,6 @@
       "beneficiary": "Dr. Martin Schnell",
       "host": "CIC nanoGUNE",
       "dates": { "start": "2021-09-01", "end": "2024-08-31" },
-      "budget": { "amount": 84700, "currency": "EUR" },
       "role": "Researcher",
       "description": "Development of label-free near-field optical microscopy approaches for ultrastructural pathology, enabling nanoscale contrast without external markers."
     },

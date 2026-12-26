@@ -70,7 +70,7 @@
           <div><strong>Program/Funder:</strong> ${escapeHtml(item.program)}${item.funder ? ` — ${escapeHtml(item.funder)}` : ''}</div>
           <div><strong>Beneficiary:</strong> ${escapeHtml(item.beneficiary)}${item.host ? ` (${escapeHtml(item.host)})` : ''}</div>
           <div><strong>Dates:</strong> ${escapeHtml(start)}–${escapeHtml(end)}</div>
-          <div><strong>Budget:</strong> ${escapeHtml(budget)}</div>
+          ${budget ? `<div><strong>Budget:</strong> ${escapeHtml(budget)}</div>` : ''}
           <div><strong>Role:</strong> ${escapeHtml(item.role)}</div>
         </div>
       </article>`;
