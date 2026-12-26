@@ -32,7 +32,7 @@
 ## PDFs
 
 - Conference PDFs: `assets/files/conference/<slug>.pdf`
-- CV PDFs: `CV/CV_Edoardo Vicentini.pdf`, `CV/CV_EV.pdf`
+- CV PDFs: `CV/CV_Edoardo Vicentini.pdf`
 
 ## OpenAlex updates
 

@@ -8,11 +8,10 @@
     name: "Edoardo Vicentini",
     role: "Postdoctoral Researcher",
     affiliation: "CIC nanoGUNE, Nanooptics Group",
-    location: "San Sebastian, Spain",
+    location: "San Sebastián, Spain",
     email: "e.vicentini@nanogune.eu",
     orcid: "0000-0003-1850-2327",
     cvScientific: `${basePath}CV/CV_Edoardo%20Vicentini.pdf`,
-    cvIndustry: `${basePath}CV/CV_EV.pdf`,
   };
 
   function applySiteConfig() {
@@ -34,10 +33,6 @@
 
     qsa('[data-site="cv-scientific"]').forEach((el) => {
       el.setAttribute("href", SITE.cvScientific);
-    });
-
-    qsa('[data-site="cv-industry"]').forEach((el) => {
-      el.setAttribute("href", SITE.cvIndustry);
     });
 
     qsa('[data-site="copy-email"]').forEach((el) => {
@@ -107,12 +102,6 @@
         .replace(/"/g, "&quot;")
         .replace(/'/g, "&#39;");
 
-    const formatAuthors = (pub) => {
-      if (Array.isArray(pub.authors)) return pub.authors.join(", ");
-      if (typeof pub.authors === "string") return pub.authors;
-      return "";
-    };
-
     const fetchJson = (url, timeoutMs = 10000) => {
       const controller = new AbortController();
       const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
@@ -125,11 +114,13 @@
     Promise.all([
       fetchJson("assets/data/publications.json"),
       fetchJson("assets/data/publications.selected.json"),
+      fetchJson("assets/data/publication_overrides.json"),
     ])
-      .then(([pubData, selectedData]) => {
-        const publications = Array.isArray(pubData)
-          ? pubData
-          : pubData.publications || [];
+      .then(([pubData, selectedData, overrides]) => {
+        const publications = global.FormatUtil.preparePublications(
+          Array.isArray(pubData) ? pubData : pubData.publications,
+          overrides,
+        );
         const selectedDois = Array.isArray(selectedData)
           ? selectedData.map((d) => normalizeDoi(d)).filter(Boolean)
           : [];
@@ -154,14 +145,14 @@
         }
         selectedList.innerHTML = items
           .map((pub) => {
-            const authors = escapeHtml(formatAuthors(pub));
+            const authors = global.FormatUtil.formatAuthorsHtml(pub.authors);
             const journal = escapeHtml(pub.journal || pub.venue || "");
             const year = pub.year ? ` (${escapeHtml(String(pub.year))})` : "";
             return `
               <div class="list-item">
-                <strong>${escapeHtml(pub.title)}</strong>
+                <h3 class="home-selected__title"><a href="https://doi.org/${escapeHtml(pub.doi)}" target="_blank" rel="noopener">${escapeHtml(pub.title)}</a></h3>
                 ${authors ? `<div class="meta">${authors}</div>` : ""}
-                <small>${journal}${year}</small>
+                <small><em>${journal}</em>${year}</small>
               </div>`;
           })
           .join("");
@@ -220,52 +211,22 @@
     });
   }
 
-  function initCvToggle() {
-    const cvRoot = qs("#cv-page") || qs("main#main");
-    if (!cvRoot) return;
-    const cvToggle = qsa(
-      '.view-toggle-btn[data-view="scientific"], .view-toggle-btn[data-view="industry"]',
-      cvRoot,
-    );
-    if (!cvToggle.length) return;
-    const storageKey = "cvView";
-    const stored = global.StorageUtil
-      ? global.StorageUtil.get(storageKey, "scientific")
-      : "scientific";
-    const initial = stored === "industry" ? "industry" : "scientific";
-
-    const applyMode = (mode) => {
-      document.body.classList.remove("mode-cv-scientific", "mode-cv-industry");
-      document.body.classList.add(
-        mode === "industry" ? "mode-cv-industry" : "mode-cv-scientific",
-      );
-      if (global.StorageUtil) {
-        global.StorageUtil.set(storageKey, mode);
-      } else {
-        localStorage.setItem(storageKey, mode);
-      }
-      cvToggle.forEach((btn) => {
-        const isActive = btn.dataset.view === mode;
-        btn.classList.toggle("is-active", isActive);
-        btn.setAttribute("aria-pressed", isActive ? "true" : "false");
-      });
+  function initNavToggle() {
+    const button = qs(".nav-toggle");
+    const nav = qs(".primary-nav");
+    if (!button || !nav) return;
+    const setOpen = (open) => {
+      nav.classList.toggle("is-open", open);
+      button.setAttribute("aria-expanded", String(open));
     };
-
-    cvToggle.forEach((btn) => {
-      btn.addEventListener("click", () => applyMode(btn.dataset.view));
-      btn.addEventListener("keydown", (event) => {
-        if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
-        event.preventDefault();
-        const current = btn.dataset.view === "industry" ? 1 : 0;
-        const nextIndex = event.key === "ArrowRight" ? Math.min(1, current + 1) : Math.max(0, current - 1);
-        const next = cvToggle[nextIndex];
-        if (!next) return;
-        applyMode(next.dataset.view);
-        next.focus();
-      });
+    button.addEventListener("click", () =>
+      setOpen(!nav.classList.contains("is-open")),
+    );
+    nav.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !nav.classList.contains("is-open")) return;
+      setOpen(false);
+      button.focus();
     });
-
-    applyMode(initial);
   }
 
   function initPageModules() {
@@ -293,11 +254,11 @@
     initSelectedPublications();
     initCopyEmail();
     initMarkdownBlocks();
-    initCvToggle();
     initPageModules();
   });
 
   document.addEventListener("layout:ready", () => {
+    initNavToggle();
     applySiteConfig();
     initHeaderOffset();
     initActiveNav();

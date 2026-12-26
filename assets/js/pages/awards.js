@@ -40,7 +40,7 @@
       <article class="award-card" data-slug="${escapeHtml(award.slug)}">
         <div class="award-media">
           <div class="award-slideshow" data-award-title="${escapeHtml(award.title)}" data-award-year="${escapeHtml(award.year)}">
-            <div class="award-placeholder">Award photos available upon request.</div>
+            ${award.logo ? `<img class="award-logo is-visible" src="${escapeHtml(award.logo)}" alt="" />` : ''}
           </div>
         </div>
         <div>

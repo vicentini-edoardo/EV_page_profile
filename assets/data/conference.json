@@ -10,8 +10,10 @@
         "start": "2026-03-01",
         "end": "2026-03-07"
       },
-      "authors": [],
-      "notes": "Invited presentation",
+      "authors": [
+        "E. Vicentini"
+      ],
+      "notes": "",
       "download": {
         "label": "Download slides",
         "path": "assets/files/conference/Nanolight2026.pdf"
@@ -27,8 +29,15 @@
         "start": "2026-03-01",
         "end": "2026-03-07"
       },
-      "authors": [],
-      "notes": "Poster presentation",
+      "authors": [
+        "E. Vicentini",
+        "N. Pajusco",
+        "C. Maciel-Escudero",
+        "X. Arrieta",
+        "R. Esteban",
+        "R. Hillenbrand"
+      ],
+      "notes": "",
       "download": {
         "label": "Download poster",
         "path": "assets/files/conference/poster_Nanolight2026.pdf"
@@ -44,8 +53,17 @@
         "start": "2025-05-19",
         "end": "2025-05-23"
       },
-      "authors": [],
-      "notes": "International congress",
+      "authors": [
+        "E. Vicentini",
+        "X. Arrieta",
+        "M. Schnell",
+        "M. Barra Burillo",
+        "A. Bylinkin",
+        "R. Esteban",
+        "J. Aizpurua",
+        "R. Hillenbrand"
+      ],
+      "notes": "",
       "download": {
         "label": "Download slides",
         "path": "assets/files/conference/spp11.pdf"
@@ -61,8 +79,16 @@
         "start": "2024-02-25",
         "end": "2024-03-02"
       },
-      "authors": [],
-      "notes": "National Congress",
+      "authors": [
+        "E. Vicentini",
+        "W. Nuansing",
+        "I. Niehues",
+        "I. Amenabar",
+        "A. M. Bittner",
+        "R. Hillenbrand",
+        "M. Schnell"
+      ],
+      "notes": "",
       "download": {
         "label": "Download poster",
         "path": "assets/files/conference/nanolight2024.pdf"
@@ -73,24 +99,27 @@
       "type": "Invited",
       "title": "Dual-comb hyperspectral digital holography",
       "event": "High-Precision Measurements and Searches for New Physics, 766. WE-Heraeus-Seminar",
-      "location": "",
+      "location": "Bad Honnef, Germany",
       "dates": {
         "start": "2022-05-09",
         "end": "2022-05-13"
       },
-      "authors": [],
+      "authors": [
+        "E. Vicentini",
+        "N. Picqué"
+      ],
       "notes": "",
       "download": {
-        "label": "Download slides",
-        "path": "assets/files/conference/we-hera-seminar-2022-dualcomb.pdf"
+        "label": "",
+        "path": ""
       }
     },
     {
       "slug": "cleo-2021-dualcomb-holography",
       "type": "Oral presentation",
       "title": "Dual-comb digital holography with high spectral resolution",
-      "event": "Conference on Lasers and Electro-Optics (CLEO), OSA Technical Digest, Optical Society of America",
-      "location": "",
+      "event": "Conference on Lasers and Electro-Optics (CLEO)",
+      "location": "Virtual meeting",
       "dates": {
         "start": "2021-05-09",
         "end": "2021-05-14"
@@ -102,7 +131,7 @@
         "T. W. Hänsch",
         "N. Picqué"
       ],
-      "notes": "International congress",
+      "notes": "",
       "download": {
         "label": "Download slides",
         "path": "assets/files/conference/cleo2021.pdf"
@@ -112,8 +141,8 @@
       "slug": "fio-2020-dualcomb-imaging",
       "type": "Oral presentation",
       "title": "High-Spectral-Resolution Imaging Spectroscopy with a Dual-Comb Interferometer",
-      "event": "Frontiers in Optics / Laser Science, OSA Technical Digest, Optical Society of America",
-      "location": "",
+      "event": "Frontiers in Optics / Laser Science",
+      "location": "Virtual meeting",
       "dates": {
         "start": "2020-09-14",
         "end": "2020-09-17"
@@ -126,7 +155,7 @@
         "T. W. Hänsch",
         "N. Picqué"
       ],
-      "notes": "International congress",
+      "notes": "",
       "download": {
         "label": "Download slides",
         "path": "assets/files/conference/fio2020.pdf"
@@ -134,7 +163,7 @@
     },
     {
       "slug": "cnr_talk_2022-dualcomb-imaging",
-      "type": "Oral presentation",
+      "type": "Invited",
       "title": "Hyperspectral imaging and holography by dual-comb spectroscopy",
       "event": "CNR-IFN Talks 2022",
       "location": "",
@@ -145,7 +174,7 @@
       "authors": [
         "E. Vicentini"
       ],
-      "notes": "Invited presentation",
+      "notes": "",
       "download": {
         "label": "Download slides",
         "path": "assets/files/conference/CNRtalk2022.pdf"
@@ -153,10 +182,10 @@
     },
     {
       "slug": "ringberg2023-s-SNOM",
-      "type": "Oral presentation",
+      "type": "Invited",
       "title": "Infrared nanoimaging and nanospectroscopy by near-field optical microscopy",
-      "event": "Workshop of Laser Spectroscopy Division, Ringberg Castle",
-      "location": "",
+      "event": "Workshop of the Laser Spectroscopy Division, Max Planck Institute of Quantum Optics",
+      "location": "Ringberg Castle, Germany",
       "dates": {
         "start": "2023-08-28",
         "end": "2023-09-01"
@@ -164,7 +193,7 @@
       "authors": [
         "E. Vicentini"
       ],
-      "notes": "Invited presentation",
+      "notes": "",
       "download": {
         "label": "Download slides",
         "path": "assets/files/conference/Ringberg 2023.pdf"
@@ -174,14 +203,14 @@
       "slug": "SIF2021",
       "type": "Oral presentation",
       "title": "High-resolution direct-comb spectrometer at 2.4 μm",
-      "event": "107° CONGRESSO NAZIONALE DELLA SIF (Società Italiana di Fisica)",
-      "location": "",
+      "event": "107th National Congress of the Italian Physical Society (SIF)",
+      "location": "Virtual meeting",
       "dates": {
-        "start": "2023-08-28",
-        "end": "2023-09-01"
+        "start": "2021-09-13",
+        "end": "2021-09-17"
       },
       "authors": [
-        "E. Vicentini", 
+        "E. Vicentini",
         "A. Rosina",
         "M. Nobis",
         "F. Canella",
@@ -189,7 +218,7 @@
         "P. Laporta",
         "G. Galzerano"
       ],
-      "notes": "Oral presentation",
+      "notes": "",
       "download": {
         "label": "Download slides",
         "path": "assets/files/conference/SIF2021.pdf"
@@ -197,10 +226,10 @@
     },
     {
       "slug": "NanoguneSeminar2025",
-      "type": "Oral presentation",
+      "type": "Seminar",
       "title": "Real-space observation of flat-band ultrastrong coupling between optical phonons and surface plasmon polaritons",
       "event": "CIC nanoGUNE Seminar",
-      "location": "",
+      "location": "San Sebastián, Spain",
       "dates": {
         "start": "2025-10-27",
         "end": "2025-10-27"
@@ -208,7 +237,7 @@
       "authors": [
         "E. Vicentini"
       ],
-      "notes": "Seminar presentation",
+      "notes": "",
       "download": {
         "label": "Download slides",
         "path": "assets/files/conference/nanoguneseminar2025.pdf"
@@ -218,8 +247,8 @@
       "slug": "Fotonica2018",
       "type": "Oral presentation",
       "title": "Ro-vibrational fine structure of CF3H by frequency-comb-assisted saturated spectroscopy at 8.6 µm",
-      "event": "Fotonica2018",
-      "location": "",
+      "event": "Fotonica 2018",
+      "location": "Lecce, Italy",
       "dates": {
         "start": "2018-05-23",
         "end": "2018-05-25"
@@ -240,7 +269,7 @@
         "P. Laporta",
         "G. Galzerano"
       ],
-      "notes": "National Congress",
+      "notes": "",
       "download": {
         "label": "Download slides",
         "path": "assets/files/conference/Fotonica2018.pdf"
@@ -251,7 +280,7 @@
       "type": "Poster",
       "title": "Multi-wavelength pseudoheterodyne interferometry for near-field imaging",
       "event": "Near-field optical nanoscopy summer school and workshop",
-      "location": "Donostia-San Sebastian, Spain",
+      "location": "San Sebastián, Spain",
       "dates": {
         "start": "2023-06-06",
         "end": "2023-06-09"
@@ -265,15 +294,11 @@
         "R. Hillenbrand",
         "M. Schnell"
       ],
-      "notes": "poster presentation",
+      "notes": "",
       "download": {
         "label": "Download poster",
         "path": "assets/files/conference/posterDonostia2023.pdf"
       }
     }
-    
-
-
-
   ]
 }

@@ -17,7 +17,12 @@
           "title": "Real-space observation of flat-band ultrastrong coupling between optical phonons and surface plasmon polaritons",
           "url": "https://doi.org/10.1038/s41563-025-02412-6"
         }
-      ]
+      ],
+      "figure": {
+        "src": "assets/img/projects/vibrational-usc-pumpprobe.webp",
+        "alt": "Pump–probe nano-FTIR schematic, near-field spectra and calculated dispersions of SiC and InAs layers",
+        "caption": "Pump–probe nano-FTIR of ultrastrong coupling between SiC phonons and InAs plasmons. Adapted from Vicentini et al., Nature Materials 25, 216–222 (2026)."
+      }
     },
     {
       "slug": "thz-plasmon-polaritons-snom",
@@ -36,7 +41,12 @@
           "title": "Real-space observation of ultraconfined in-plane anisotropic acoustic terahertz plasmon polaritons",
           "url": "https://doi.org/10.1038/s41563-023-01547-8"
         }
-      ]
+      ],
+      "figure": {
+        "src": "assets/img/projects/thz-plasmon-polaritons-snom.webp",
+        "alt": "Schematic of near-field imaging and THz near-field images of silver telluride platelets",
+        "caption": "THz near-field images of Ag₂Te platelets at 2.52 and 4.25 THz. Adapted from Chen et al., Nature Materials 22, 860–866 (2023)."
+      }
     },
     {
       "slug": "multifrequency-snom",
@@ -55,7 +65,12 @@
           "title": "Pseudoheterodyne interferometry for multicolor near-field imaging",
           "url": "https://doi.org/10.1364/oe.492213"
         }
-      ]
+      ],
+      "figure": {
+        "src": "assets/img/projects/multifrequency-snom.webp",
+        "alt": "Diagram of a two-laser s-SNOM setup with time-division multiplexing",
+        "caption": "Setup for near-field imaging at two wavelengths at once. Adapted from Vicentini et al., Optics Express 31, 22308 (2023)."
+      }
     },
     {
       "slug": "weak-molecular-absorption-snom",
@@ -74,7 +89,12 @@
           "title": "Identification of weak molecular absorption in single-wavelength s-SNOM images",
           "url": "https://doi.org/10.1364/oe.483804"
         }
-      ]
+      ],
+      "figure": {
+        "src": "assets/img/projects/weak-molecular-absorption-snom.webp",
+        "alt": "Topography, near-field phase images and spectrum of PMMA and polystyrene layers",
+        "caption": "Near-field phase images of PMMA and polystyrene around the PMMA absorption line. Adapted from Niehues et al., Optics Express 31, 7012–7022 (2023)."
+      }
     },
     {
       "slug": "dual-comb-digital-holography",
@@ -93,7 +113,12 @@
           "title": "Dual-comb hyperspectral digital holography",
           "url": "https://doi.org/10.1038/s41566-021-00892-x"
         }
-      ]
+      ],
+      "figure": {
+        "src": "assets/img/projects/dual-comb-digital-holography.webp",
+        "alt": "Three-dimensional height map of a coin reconstructed by dual-comb holography",
+        "caption": "Three-dimensional map of a coin reconstructed by dual-comb holography. Adapted from Vicentini et al., Nature Photonics 15, 890–894 (2021)."
+      }
     },
     {
       "slug": "dual-comb-hyperspectral-imaging",
@@ -112,7 +137,12 @@
           "title": "High-Spectral-Resolution Imaging Spectroscopy with a Dual-Comb Interferometer",
           "url": "https://doi.org/10.1364/ls.2020.ltu2f.3"
         }
-      ]
+      ],
+      "figure": {
+        "src": "assets/img/projects/dual-comb-hyperspectral-imaging.webp",
+        "alt": "Diagram of a dual-comb interferometer with gas cell and camera",
+        "caption": "Dual-comb interferometer with gas cell and camera. Adapted from Vicentini et al., Frontiers in Optics, LTu2F.3 (2020)."
+      }
     },
     {
       "slug": "direct-comb-gas-spectroscopy",
@@ -158,7 +188,12 @@
           "title": "Absolute frequency metrology of the CHF3 8.6-µm ro-vibrational spectrum at 10−11 level",
           "url": "https://doi.org/10.1016/j.jqsrt.2020.106963"
         }
-      ]
+      ],
+      "figure": {
+        "src": "assets/img/projects/comb-assisted-laser-spectroscopy.webp",
+        "alt": "Diagram of a mid-infrared comb-referenced quantum cascade laser spectrometer",
+        "caption": "Comb-referenced mid-infrared spectrometer. Adapted from Gambetta et al., APL Photonics 3, 046103 (2018)."
+      }
     }
   ]
 }

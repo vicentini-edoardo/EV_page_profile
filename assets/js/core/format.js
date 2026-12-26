@@ -58,5 +58,47 @@
     return new Intl.DateTimeFormat(getLocale(), { year: 'numeric', month: 'short' }).format(date);
   };
 
-  global.FormatUtil = { formatDateRange, formatCurrency, formatMonthYear };
+  const OWNER_PATTERN = /^(edoardo|e\.)\s+vicentini$/i;
+  const CONFERENCE_PATTERN = /conference|congress|frontiers in optics|symposium|sensing/i;
+
+  const escapeHtml = (value) => String(value || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+
+  const formatAuthorsHtml = (authors) => (Array.isArray(authors) ? authors : [])
+    .map((name) => (OWNER_PATTERN.test(String(name).trim())
+      ? `<strong class="author-self">${escapeHtml(name)}</strong>`
+      : escapeHtml(name)))
+    .join(', ');
+
+  const getPublicationType = (pub) => {
+    const doi = String(pub.doi || '').toLowerCase();
+    if (!doi) return 'Other';
+    if (doi.includes('zenodo')) return 'Software & data';
+    if (doi.includes('arxiv')) return 'Preprint';
+    if (CONFERENCE_PATTERN.test(pub.journal || '') || doi.includes('epjconf')) return 'Conference paper';
+    return 'Journal article';
+  };
+
+  // publications.json is generated, so display fixes are applied here.
+  const preparePublications = (items, overrides) => (items || []).map((pub) => {
+    const fixes = (overrides || {})[String(pub.doi || '').toLowerCase()] || {};
+    const merged = { ...pub, ...fixes };
+    if (String(pub.doi || '').includes('zenodo')) merged.journal = 'Zenodo';
+    const pages = String(merged.pages || '').split('-');
+    if (pages.length === 2 && pages[0] === pages[1]) merged.pages = pages[0];
+    merged.type = merged.type || getPublicationType(merged);
+    return merged;
+  });
+
+  global.FormatUtil = {
+    formatDateRange,
+    formatCurrency,
+    formatMonthYear,
+    formatAuthorsHtml,
+    preparePublications
+  };
 })(window);

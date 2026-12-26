@@ -5,16 +5,17 @@
     const DATA_URL = 'assets/data/publications.json';
     const SELECTED_URL = 'assets/data/publications.selected.json';
     const IMAGES_URL = 'assets/data/publication_images.json';
+    const OVERRIDES_URL = 'assets/data/publication_overrides.json';
     const FETCH_TIMEOUT_MS = 10000;
-    const MAX_RENDER_COUNT = 600;
+    const INITIAL_RENDER_COUNT = 12;
 
     const yearSelect = document.getElementById('filter-year');
     const typeSelect = document.getElementById('filter-type');
     const searchInput = document.getElementById('filter-search');
-    const tagContainer = document.getElementById('filter-tags');
+    const countEl = document.getElementById('publications-count');
     const selectedList = document.getElementById('selected-publications-list');
 
-    let activeTags = new Set();
+    let showAll = false;
     let publications = [];
     let selectedDois = [];
     let imageMap = {};
@@ -175,7 +176,7 @@
     }
 
     function renderPublication(pub) {
-      const authors = formatAuthors(pub);
+      const authors = global.FormatUtil.formatAuthorsHtml(pub.authors);
       const titleLink = safeExternalUrl(pub.doi_url, safeExternalUrl(pub.openalex_url, '#'));
       const externalAttrs = titleLink === '#'
         ? ''
@@ -187,8 +188,7 @@
         ${mediaHtml}
         <div class="pub-main">
           <h3 class="pub-title"><a href="${escapeHtml(titleLink)}"${externalAttrs}>${escapeHtml(pub.title)}</a></h3>
-          ${authors ? `<div class="pub-authors">${escapeHtml(authors)}</div>` : ''}
-          ${!authors ? '<div class="pub-authors missing">Authors: (add in overrides)</div>' : ''}
+          ${authors ? `<div class="pub-authors">${authors}</div>` : ''}
           ${buildVenueLine(pub)}
           ${renderDoiLine(pub)}
         </div>
@@ -444,29 +444,6 @@
       selectedList.innerHTML = list.map(renderPublication).join('');
     }
 
-    function renderTags(items) {
-      if (!tagContainer) return;
-      const tags = new Set();
-      items.forEach((pub) => (pub.tags || []).forEach((tag) => tags.add(tag)));
-      tagContainer.innerHTML = '';
-      tags.forEach((tag) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.textContent = tag;
-        btn.addEventListener('click', () => {
-          if (activeTags.has(tag)) {
-            activeTags.delete(tag);
-            btn.classList.remove('active');
-          } else {
-            activeTags.add(tag);
-            btn.classList.add('active');
-          }
-          renderList();
-        });
-        tagContainer.appendChild(btn);
-      });
-    }
-
     function renderYearOptions(items) {
       if (!yearSelect) return;
       const years = Array.from(new Set(items.map((pub) => pub.year).filter((year) => year)))
@@ -500,8 +477,6 @@
       const type = typeSelect ? typeSelect.value : 'all';
       if (type !== 'all' && String(pub.type) !== type) return false;
 
-      if (activeTags.size > 0 && !(pub.tags || []).some((tag) => activeTags.has(tag))) return false;
-
       const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
       if (!query) return true;
       const haystack = [
@@ -515,16 +490,28 @@
 
     function renderList() {
       const filtered = publications.filter(matchesFilters);
+      if (countEl) {
+        countEl.textContent = `${numberFormatter.format(filtered.length)} of ${numberFormatter.format(publications.length)} records`;
+      }
       if (!filtered.length) {
         listEl.innerHTML = '<div class="card"><p>No publications match these filters. Try clearing one or more filters.</p></div>';
         return;
       }
-      const tooMany = filtered.length > MAX_RENDER_COUNT;
-      const visibleItems = tooMany ? filtered.slice(0, MAX_RENDER_COUNT) : filtered;
-      const truncationNotice = tooMany
-        ? `<div class="card"><p>Showing ${numberFormatter.format(MAX_RENDER_COUNT)} of ${numberFormatter.format(filtered.length)} results. Refine filters for a narrower result set.</p></div>`
-        : '';
-      listEl.innerHTML = truncationNotice + visibleItems.map(renderPublication).join('');
+      const visibleItems = showAll ? filtered : filtered.slice(0, INITIAL_RENDER_COUNT);
+      listEl.innerHTML = visibleItems.map(renderPublication).join('');
+      if (visibleItems.length < filtered.length) {
+        const more = document.createElement('button');
+        more.type = 'button';
+        more.className = 'btn ghost publications-more';
+        more.textContent = `Show all ${numberFormatter.format(filtered.length)}`;
+        more.addEventListener('click', () => {
+          showAll = true;
+          renderList();
+          const nextLink = listEl.querySelectorAll('.pub-title a')[INITIAL_RENDER_COUNT];
+          if (nextLink) nextLink.focus({ preventScroll: true });
+        });
+        listEl.appendChild(more);
+      }
       initSlideshows();
     }
 
@@ -578,10 +565,12 @@
       .catch(() => {
         imageMap = {};
       }))
-      .then(() => getJson(DATA_URL))
-      .then((data) => {
-        publications = Array.isArray(data) ? data : data.publications;
-        publications = publications || [];
+      .then(() => Promise.all([getJson(DATA_URL), getJson(OVERRIDES_URL).catch(() => ({}))]))
+      .then(([data, overrides]) => {
+        publications = global.FormatUtil.preparePublications(
+          Array.isArray(data) ? data : data.publications,
+          overrides
+        );
         publications = publications.slice().sort((a, b) => {
           const yearA = a.year || 0;
           const yearB = b.year || 0;
@@ -594,7 +583,6 @@
 
         renderSummaryChart(publications);
         renderSelected(publications);
-        renderTags(publications);
         renderYearOptions(publications);
         renderTypeOptions(publications);
         renderList();

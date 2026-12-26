@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Publications | Edoardo Vicentini</title>
-  <meta name="description" content="Publications and citation trends for Edoardo Vicentini sourced from OpenAlex." />
+  <meta name="description" content="Journal papers, conference papers, preprints, software and datasets by Edoardo Vicentini in nano-optics, frequency combs and laser spectroscopy." />
   <meta property="og:title" content="Publications | Edoardo Vicentini" />
-  <meta property="og:description" content="Publications and citation trends for Edoardo Vicentini sourced from OpenAlex." />
+  <meta property="og:description" content="Journal papers, conference papers, preprints, software and datasets by Edoardo Vicentini in nano-optics, frequency combs and laser spectroscopy." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://vicentini-edoardo.github.io/EV_page_profile/publications.html" />
   <meta property="og:image" content="https://vicentini-edoardo.github.io/EV_page_profile/home_back.PNG" />
@@ -14,25 +14,27 @@
   <meta name="twitter:image" content="https://vicentini-edoardo.github.io/EV_page_profile/home_back.PNG" />
   <link rel="canonical" href="https://vicentini-edoardo.github.io/EV_page_profile/publications.html" />
 
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="assets/css/base.css" />
   <link rel="stylesheet" href="assets/css/print.css" />
 </head>
-<body id="publications-page-body">
+<body id="publications-page-body" class="page-standard">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" aria-label="Site header" data-partial="header"></header>
 
-  <main id="main">
-    <section class="hero" aria-label="Publications hero">
-      <section class="section container publications-intro" aria-label="Publications introduction">
-        <div class="hero__content">
-          <p class="hero__eyebrow">PUBLICATIONS</p>
-          <h1 class="hero__title">Publications</h1>
-          <p class="hero__focus">OpenAlex-sourced records, citation snapshots, and conference contributions.</p>
+  <main id="main" class="container">
+      <section class="section page-hero" aria-label="Publications introduction">
+        <div class="section-header">
+          <div>
+            <h1>Publications</h1>
+            <p class="tagline">Papers on near-field nano-optics, polaritons, frequency combs and laser spectroscopy, with the software and data behind them.</p>
+          </div>
         </div>
 
         <div class="page-shortcuts" aria-label="Publications page shortcuts">
           <a class="pill" href="#all-publications">All publications</a>
-          <a class="pill" href="#conference-access">Conferences</a>
+          <a class="pill" href="#citations-summary">Citations</a>
+          <a class="pill" href="#conference-access">Talks</a>
         </div>
 
         <div class="card">
@@ -41,11 +43,11 @@
         </div>
       </section>
 
-      <section class="section container" id="all-publications">
+      <section class="section" id="all-publications">
         <div class="section-header">
           <div>
             <h2>All publications</h2>
-            <p class="tagline">Refine the list by year, publication type, and topic tags.</p>
+            <p class="tagline">Filter by year, type or keyword.</p>
           </div>
         </div>
 
@@ -65,7 +67,7 @@
               <input id="filter-search" type="search" placeholder="Search by keyword" aria-label="Search publications" />
             </div>
           </div>
-          <div class="tag-list" id="filter-tags" aria-label="Filter by topic tag"></div>
+          <p class="meta" id="publications-count" role="status"></p>
         </section>
 
         <div id="publications-list" class="list"></div>
@@ -75,19 +77,19 @@
             <div class="citations-summary-header-top">
               <h2>Total citations by year (last 10 years)</h2>
               <nav class="citations-summary-links" aria-label="Citation profiles">
-                <a class="citations-summary-link" href="https://scholar.google.it/citations?user=6h68BzEAAAAJ&hl=it" target="_blank" rel="noopener">Google Scholar</a>
+                <a class="citations-summary-link" href="https://scholar.google.com/citations?user=6h68BzEAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
                 <a class="citations-summary-link" href="https://www.webofscience.com/wos/author/record/2391087" target="_blank" rel="noopener">Web of Science</a>
                 <a class="citations-summary-link" href="https://orcid.org/0000-0003-1850-2327" target="_blank" rel="noopener">ORCID</a>
               </nav>
             </div>
-            <p class="meta">Aggregated from OpenAlex counts_by_year.</p>
+            <p class="meta">Citation counts from OpenAlex, updated weekly. Other databases may differ.</p>
           </div>
           <div id="citations-summary-chart" class="citations-summary-chart">Loading citation trends...</div>
         </div>
 
       </section>
 
-      <section class="section container" id="conference-access">
+      <section class="section" id="conference-access">
         <div class="card home-contact__panel">
           <div>
             <h2>Talks &amp; conference contributions</h2>
@@ -98,10 +100,9 @@
           </div>
         </div>
       </section>
-
-      <footer class="footer" data-partial="footer"></footer>
-    </section>
   </main>
+
+  <footer class="footer" data-partial="footer"></footer>
 
   <script src="assets/js/core/dom.js"></script>
   <script src="assets/js/core/storage.js"></script>

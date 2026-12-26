@@ -35,25 +35,24 @@ def sanitize_slug(value: str) -> str:
     return value or "project"
 
 
-def make_methods_list(methods: List[str]) -> str:
-    if not methods:
-        return "<p>Methods: (to be added)</p>"
-    items = "".join(f"<li>{html.escape(method)}</li>" for method in methods)
-    return f"<ul>{items}</ul>"
-
-
-def make_methods_pills(methods: List[str]) -> str:
+def make_methods_badges(methods: List[str]) -> str:
     if not methods:
         return ""
-    pills = "".join(f"<span class=\"pill\">{html.escape(method)}</span>" for method in methods)
-    return pills
+    badges = "".join(f"<span class=\"badge\">{html.escape(method)}</span>" for method in methods)
+    return badges
 
 
-def make_why_it_matters(summary: str) -> str:
-    summary = summary.strip()
-    if summary:
-        return f"{html.escape(summary)} This work supports rigorous, reproducible nano-optics experiments and helps translate measurements into device-relevant insights."
-    return "This work supports rigorous, reproducible nano-optics experiments and helps translate measurements into device-relevant insights."
+def make_figure(figure: Any) -> str:
+    if not isinstance(figure, dict) or not figure.get("src"):
+        return ""
+    src = html.escape("../" + str(figure["src"]), quote=True)
+    alt = html.escape(str(figure.get("alt", "")), quote=True)
+    caption = html.escape(str(figure.get("caption", "")))
+    return (
+        '<figure class="project-figure">'
+        f'<a href="{src}"><img src="{src}" alt="{alt}" /></a>'
+        f"<figcaption>{caption}</figcaption></figure>"
+    )
 
 
 def render_project(template: str, project: Dict[str, Any]) -> str:
@@ -71,15 +70,13 @@ def render_project(template: str, project: Dict[str, Any]) -> str:
         "{{YEAR}}": year,
         "{{SUMMARY}}": summary,
         "{{ROLE}}": role,
-        "{{METHODS_LIST}}": make_methods_list(methods),
-        "{{METHODS_PILLS}}": make_methods_pills(methods),
-        "{{WHY_IT_MATTERS}}": make_why_it_matters(summary),
+        "{{METHODS_BADGES}}": make_methods_badges(methods),
+        "{{FIGURE}}": make_figure(project.get("figure")),
         "{{PUBLICATIONS_LIST}}": "<ul>" + "".join(
             f'<li><a href="{html.escape(str(pub["url"]), quote=True)}">'
             f'{html.escape(str(pub["title"]))}</a></li>'
             for pub in project.get("publications", [])
         ) + "</ul>" if project.get("publications") else "<p>No publications listed yet.</p>",
-        "{{TIMELINE}}": year or "(to be added)",
         "{{NAV_ACTIVE_PROJECTS}}": "active",
         "{{SLUG}}": slug,
         "{{CANONICAL}}": canonical,
