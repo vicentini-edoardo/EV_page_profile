@@ -45,6 +45,7 @@ EV_page_profile/
 │   │   │   ├── content.js            # Content/markdown fetch loader
 │   │   │   └── markdown.js           # Markdown parser with heading anchors
 │   │   ├── features/
+│   │   │   ├── heroWaves.js          # Homepage hero wave motion (WebGL, falls back to the still image)
 │   │   │   ├── slideshow.js          # Award carousel
 │   │   │   └── toggleView.js         # View mode toggle helpers
 │   │   └── pages/                    # Page-specific modules (loaded on-demand)

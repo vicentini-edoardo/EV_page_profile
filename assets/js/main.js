@@ -255,6 +255,7 @@
     initCopyEmail();
     initMarkdownBlocks();
     initPageModules();
+    global.HeroWaves?.init();
   });
 
   document.addEventListener("layout:ready", () => {
