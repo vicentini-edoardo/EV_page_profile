@@ -184,7 +184,7 @@
         0
       ]
     },
-    "selected": false
+    "selected": true
   },
   {
     "openalex_id": "https://openalex.org/W7224931002",
@@ -789,7 +789,7 @@
     "pages": "860-866",
     "doi": "10.1038/s41563-023-01547-8",
     "doi_url": "https://doi.org/10.1038/s41563-023-01547-8",
-    "citations_total": 63,
+    "citations_total": 64,
     "citations_last5": {
       "years": [
         2022,
@@ -803,7 +803,7 @@
         7,
         20,
         21,
-        15
+        16
       ]
     },
     "citations_by_year": {
@@ -829,10 +829,10 @@
         7,
         20,
         21,
-        15
+        16
       ]
     },
-    "selected": false
+    "selected": true
   },
   {
     "openalex_id": "https://openalex.org/W4377096925",
@@ -1025,7 +1025,7 @@
         5
       ]
     },
-    "selected": false
+    "selected": true
   },
   {
     "openalex_id": "https://openalex.org/W4290711235",
@@ -2154,7 +2154,7 @@
       "Edoardo Vicentini",
       "Alessio Gambetta",
       "Nicola Coluccelli",
-      "C. Svelto",
+      "Cesare Svelto",
       "Paolo Laporta",
       "Gianluca Galzerano"
     ],
@@ -2165,7 +2165,7 @@
     "pages": "1346-1349",
     "doi": "10.1364/ol.386429",
     "doi_url": "https://doi.org/10.1364/ol.386429",
-    "citations_total": 31,
+    "citations_total": 32,
     "citations_last5": {
       "years": [
         2022,
@@ -2179,7 +2179,7 @@
         4,
         5,
         2,
-        2
+        3
       ]
     },
     "citations_by_year": {
@@ -2205,7 +2205,7 @@
         4,
         5,
         2,
-        2
+        3
       ]
     },
     "selected": false
@@ -2411,7 +2411,7 @@
     "authors": [
       "Yuchen Wang",
       "Nicola Coluccelli",
-      "C. Svelto",
+      "Cesare Svelto",
       "Paolo Laporta",
       "Gianluca Galzerano",
       "Stanislav O. Leonov",
